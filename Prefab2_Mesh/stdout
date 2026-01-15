@@ -1,0 +1,566 @@
+[openstudio.CLI] <-2> Setting Log Level to Debug (-2)
+[openstudio.workflow.OSWorkflow] <Debug> Removing existing run directory: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/run
+[openstudio.workflow.OSWorkflow] <Debug> Registering that the workflow has started with the adapter
+[openstudio.workflow.OSWorkflow] <Debug> Initialization - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                         Starting State Initialization                          │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Debug> The root_dir for the datapoint is C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources
+[openstudio.workflow.OSWorkflow] <Debug> Removing existing generated files directory: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/generated_files
+[openstudio.workflow.OSWorkflow] <Debug> Creating generated files directory: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/generated_files
+[openstudio.workflow.OSWorkflow] <Debug> Removing existing reports directory: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/reports
+[openstudio.workflow.OSWorkflow] <Debug> Finding and loading the seed file
+[openstudio.worklow.Util] <Info> Loading OSM model
+[openstudio.worklow.Util] <Info> Reading in OSM model C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/Prefab2_Mesh.osm
+[openstudio.osversion.VersionTranslator] <Debug> Starting translation from Version 3.8.0.
+[openstudio.osversion.VersionTranslator] <Debug> Initial model has 2074 objects.
+[openstudio.osversion.VersionTranslator] <Debug> Final model has 2074 objects in IDF form.
+[utilities.idf.Workspace] <Debug> Workspace::isValid called.
+[openstudio.osversion.VersionTranslator] <Debug> Final model has 2074 objects in Model form.
+[openstudio.workflow.OSWorkflow] <Debug> Initialize the weather file from osw
+[openstudio.workflow.OSWorkflow] <Debug> Search for weather file defined by osw CYP_NI_Nicosia_Aglantzia.epw
+[openstudio.EpwFile] <Warn> Appears there are no design condition fields in the EPW file 'C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/files/CYP_NI_Nicosia_Aglantzia.epw'
+[openstudio.EpwFile] <Debug> No Daylightings Saving start Date
+[openstudio.EpwFile] <Info> Successive data points (2011-Jan-31 to 2022-Feb-01, ending on line 753) are greater than 1 day apart in EPW file 'C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/files/CYP_NI_Nicosia_Aglantzia.epw'. Data will be treated as typical (TMY)
+[38;2;000;128;000m#######################Returned from State Initialization#######################[0m
+[openstudio.workflow.OSWorkflow] <Debug> OpenStudioMeasures - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                       Starting State OpenStudioMeasures                        │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to execute OpenStudio Measures
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type ModelMeasure
+[openstudio.workflow.OSWorkflow] <Debug> Running step 0
+[openstudio.workflow.OSWorkflow] <Debug> Find model's weather file and update LastEpwFilePath
+[openstudio.workflow.OSWorkflow] <Debug> Search for weather file C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/files/CYP_NI_Nicosia_Aglantzia.epw
+[openstudio.workflow.OSWorkflow] <Debug> Creating run directory for measure in 'C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/run/000_AddWindAndStackOpenArea'
+[openstudio.workflow.OSWorkflow] <Debug> Found AddWindAndStackOpenArea at primaryScriptPath: 'C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/measures/AddWindAndStackOpenArea/measure.rb'
+[openstudio.workflow.OSWorkflow] <Debug> Class Name: AddWindAndStackOpenArea
+[openstudio.workflow.OSWorkflow] <Debug> Measure Script Path: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/measures/AddWindAndStackOpenArea/measure.rb
+[openstudio.workflow.OSWorkflow] <Debug> Measure Type: ModelMeasure
+[openstudio.workflow.OSWorkflow] <Debug> Measure Language: Ruby
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
+[ruby] <Debug> Found system gem bundler 2.4.10, overrides embedded gem
+[ruby] <Debug> Found system gem matrix 0.4.2, overrides embedded gem
+[ruby] <Debug> Found system gem rexml 3.2.5, overrides embedded gem
+[ruby] <Debug> Adding dependency on abbrev '~> 0.1.1'
+[ruby] <Debug> Adding dependency on base64 '~> 0.1.1'
+[ruby] <Debug> Adding dependency on benchmark '~> 0.2.1'
+[ruby] <Debug> Adding dependency on bigdecimal '~> 3.1.3'
+[ruby] <Debug> Adding dependency on bundler '~> 2.4.10'
+[ruby] <Debug> Adding dependency on cgi '~> 0.3.6'
+[ruby] <Debug> Adding dependency on csv '~> 3.2.6'
+[ruby] <Debug> Adding dependency on date '~> 3.3.3'
+[ruby] <Debug> Adding dependency on delegate '~> 0.3.0'
+[ruby] <Debug> Adding dependency on did_you_mean '~> 1.6.3'
+[ruby] <Debug> Adding dependency on digest '~> 3.1.1'
+[ruby] <Debug> Adding dependency on drb '~> 2.1.1'
+[ruby] <Debug> Adding dependency on english '~> 0.7.2'
+[ruby] <Debug> Adding dependency on erb '~> 4.0.2'
+[ruby] <Debug> Adding dependency on error_highlight '~> 0.5.1'
+[ruby] <Debug> Adding dependency on etc '~> 1.4.2'
+[ruby] <Debug> Adding dependency on fcntl '~> 1.0.2'
+[ruby] <Debug> Adding dependency on fiddle '~> 1.1.1'
+[ruby] <Debug> Adding dependency on fileutils '~> 1.7.0'
+[ruby] <Debug> Adding dependency on find '~> 0.1.1'
+[ruby] <Debug> Adding dependency on forwardable '~> 1.3.3'
+[ruby] <Debug> Adding dependency on getoptlong '~> 0.2.0'
+[ruby] <Debug> Adding dependency on io-nonblock '~> 0.2.0'
+[ruby] <Debug> Adding dependency on io-wait '~> 0.3.0'
+[ruby] <Debug> Adding dependency on ipaddr '~> 1.2.5'
+[ruby] <Debug> Adding dependency on json '~> 2.6.3'
+[ruby] <Debug> Adding dependency on logger '~> 1.5.3'
+[ruby] <Debug> Adding dependency on mutex_m '~> 0.1.2'
+[ruby] <Debug> Adding dependency on net-http '~> 0.3.2'
+[ruby] <Debug> Adding dependency on net-protocol '~> 0.2.1'
+[ruby] <Debug> Adding dependency on nkf '~> 0.1.2'
+[ruby] <Debug> Adding dependency on observer '~> 0.1.1'
+[ruby] <Debug> Adding dependency on open-uri '~> 0.3.0'
+[ruby] <Debug> Adding dependency on open3 '~> 0.1.2'
+[ruby] <Debug> Adding dependency on openssl '~> 3.1.0'
+[ruby] <Debug> Adding dependency on optparse '~> 0.3.1'
+[ruby] <Debug> Adding dependency on ostruct '~> 0.5.5'
+[ruby] <Debug> Adding dependency on pathname '~> 0.2.1'
+[ruby] <Debug> Adding dependency on pp '~> 0.4.0'
+[ruby] <Debug> Adding dependency on prettyprint '~> 0.1.1'
+[ruby] <Debug> Adding dependency on pstore '~> 0.1.2'
+[ruby] <Debug> Adding dependency on psych '~> 5.0.1'
+[ruby] <Debug> Adding dependency on racc '~> 1.6.2'
+[ruby] <Debug> Adding dependency on rdoc '~> 6.5.0'
+[ruby] <Debug> Adding dependency on resolv '~> 0.2.2'
+[ruby] <Debug> Adding dependency on resolv-replace '~> 0.1.1'
+[ruby] <Debug> Adding dependency on rinda '~> 0.1.1'
+[ruby] <Debug> Adding dependency on ruby2_keywords '~> 0.0.5'
+[ruby] <Debug> Adding dependency on securerandom '~> 0.2.2'
+[ruby] <Debug> Adding dependency on set '~> 1.0.3'
+[ruby] <Debug> Adding dependency on shellwords '~> 0.1.0'
+[ruby] <Debug> Adding dependency on singleton '~> 0.1.1'
+[ruby] <Debug> Adding dependency on stringio '~> 3.0.4'
+[ruby] <Debug> Adding dependency on strscan '~> 3.0.5'
+[ruby] <Debug> Adding dependency on syntax_suggest '~> 1.0.2'
+[ruby] <Debug> Adding dependency on tempfile '~> 0.1.3'
+[ruby] <Debug> Adding dependency on time '~> 0.2.2'
+[ruby] <Debug> Adding dependency on timeout '~> 0.3.1'
+[ruby] <Debug> Adding dependency on tmpdir '~> 0.1.3'
+[ruby] <Debug> Adding dependency on tsort '~> 0.1.1'
+[ruby] <Debug> Adding dependency on un '~> 0.2.1'
+[ruby] <Debug> Adding dependency on uri '~> 0.12.1'
+[ruby] <Debug> Adding dependency on weakref '~> 0.1.2'
+[ruby] <Debug> Adding dependency on win32ole '~> 1.8.9'
+[ruby] <Debug> Adding dependency on yaml '~> 0.2.1'
+[ruby] <Debug> Adding dependency on zlib '~> 3.0.0'
+[ruby] <Debug> Adding dependency on matrix '~> 0.4.2'
+[ruby] <Debug> Adding dependency on minitest '~> 5.14.4'
+[ruby] <Debug> Adding dependency on net-ftp '~> 0.2.0'
+[ruby] <Debug> Adding dependency on net-imap '~> 0.3.4'
+[ruby] <Debug> Adding dependency on net-pop '~> 0.1.2'
+[ruby] <Debug> Adding dependency on net-smtp '~> 0.3.3'
+[ruby] <Debug> Adding dependency on power_assert '~> 2.0.3'
+[ruby] <Debug> Adding dependency on prime '~> 0.1.2'
+[ruby] <Debug> Adding dependency on rake '~> 13.2.1'
+[ruby] <Debug> Adding dependency on rbs '~> 2.8.2'
+[ruby] <Debug> Adding dependency on rexml '~> 3.2.5'
+[ruby] <Debug> Adding dependency on rss '~> 0.2.9'
+[ruby] <Debug> Adding dependency on test-unit '~> 3.5.7'
+[ruby] <Debug> Adding dependency on typeprof '~> 0.21.3'
+[ruby] <Debug> Adding dependency on addressable '~> 2.8.1'
+[ruby] <Debug> Adding dependency on ansi '~> 1.5.0'
+[ruby] <Debug> Adding dependency on ast '~> 2.4.2'
+[ruby] <Debug> Adding dependency on bcl '~> 0.8.0'
+[ruby] <Debug> Adding dependency on builder '~> 3.2.4'
+[ruby] <Debug> Adding dependency on byebug '~> 11.1.3'
+[ruby] <Debug> Adding dependency on docile '~> 1.4.0'
+[ruby] <Debug> Adding dependency on faraday '~> 1.0.1'
+[ruby] <Debug> Adding dependency on git '~> 1.12.0'
+[ruby] <Debug> Adding dependency on jaro_winkler '~> 1.5.6'
+[ruby] <Debug> Adding dependency on json-schema '~> 2.7.0'
+[ruby] <Debug> Adding dependency on macaddr '~> 1.7.2'
+[ruby] <Debug> Adding dependency on mini_portile2 '~> 2.8.6'
+[ruby] <Debug> Adding dependency on minitar '~> 0.9'
+[ruby] <Debug> Adding dependency on minitest-reporters '~> 1.4.3'
+[ruby] <Debug> Adding dependency on msgpack '~> 1.7.2'
+[ruby] <Debug> Adding dependency on multipart-post '~> 2.4.1'
+[ruby] <Debug> Adding dependency on octokit '~> 4.18.0'
+[ruby] <Debug> Adding dependency on oga '~> 3.2'
+[ruby] <Debug> Adding dependency on openstudio-extension '~> 0.8.0'
+[ruby] <Debug> Adding dependency on openstudio-standards '~> 0.6.1'
+[ruby] <Debug> Adding dependency on openstudio-workflow '~> 2.4.0'
+[ruby] <Debug> Adding dependency on openstudio_measure_tester '~> 0.4.0'
+[ruby] <Debug> Adding dependency on oslg '~> 0.3.0'
+[ruby] <Debug> Adding dependency on osut '~> 0.5.0'
+[ruby] <Debug> Adding dependency on parallel '~> 1.19.1'
+[ruby] <Debug> Adding dependency on parser '~> 3.2.2.2'
+[ruby] <Debug> Adding dependency on public_suffix '~> 5.0.5'
+[ruby] <Debug> Adding dependency on rainbow '~> 3.1.1'
+[ruby] <Debug> Adding dependency on rchardet '~> 1.8.0'
+[ruby] <Debug> Adding dependency on regexp_parser '~> 2.9.0'
+[ruby] <Debug> Adding dependency on rubocop '~> 1.50.0'
+[ruby] <Debug> Adding dependency on rubocop-ast '~> 1.30.0'
+[ruby] <Debug> Adding dependency on rubocop-checkstyle_formatter '~> 0.6.0'
+[ruby] <Debug> Adding dependency on rubocop-performance '~> 1.20.0'
+[ruby] <Debug> Adding dependency on ruby-ll '~> 2.1.3'
+[ruby] <Debug> Adding dependency on ruby-ole '~> 1.2.13.1'
+[ruby] <Debug> Adding dependency on ruby-progressbar '~> 1.13.0'
+[ruby] <Debug> Adding dependency on rubyzip '~> 2.3.2'
+[ruby] <Debug> Adding dependency on sawyer '~> 0.8.2'
+[ruby] <Debug> Adding dependency on simplecov '~> 0.22.0'
+[ruby] <Debug> Adding dependency on simplecov-html '~> 0.12.3'
+[ruby] <Debug> Adding dependency on simplecov_json_formatter '~> 0.1.4'
+[ruby] <Debug> Adding dependency on spreadsheet '~> 1.2.9'
+[ruby] <Debug> Adding dependency on sqlite3 '~> 1.7.2'
+[ruby] <Debug> Adding dependency on systemu '~> 2.6.5'
+[ruby] <Debug> Adding dependency on tbd '~> 3.4.1'
+[ruby] <Debug> Adding dependency on topolys '~> 0.6.2'
+[ruby] <Debug> Adding dependency on unicode-display_width '~> 2.5.0'
+[ruby] <Debug> Adding dependency on uuid '~> 2.3.9'
+[ruby] <Debug> Adding dependency on yamler '~> 0.1.0'
+[ruby] <Debug> Adding dependency on zliby '~> 0.0.5'
+[ruby] <Debug> Processing 132 activation requests
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/abbrev-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/base64-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/benchmark-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/bigdecimal-3.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/bundler-2.4.10.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/cgi-0.3.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/csv-3.2.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/date-3.3.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/delegate-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/did_you_mean-1.6.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/digest-3.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/ruby2_keywords-0.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/drb-2.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/english-0.7.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/erb-4.0.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/error_highlight-0.5.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/etc-1.4.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/fcntl-1.0.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/fiddle-1.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/fileutils-1.7.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/find-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/forwardable-1.3.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/getoptlong-0.2.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-nonblock-0.2.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/io-wait-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/ipaddr-1.2.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/json-2.6.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/logger-1.5.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/mutex_m-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/uri-0.12.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-http-0.3.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/timeout-0.3.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/net-protocol-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/nkf-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/observer-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/time-0.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/stringio-3.0.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/open-uri-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/open3-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/openssl-3.1.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/optparse-0.3.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/ostruct-0.5.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/pathname-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/prettyprint-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/pp-0.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/pstore-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/psych-5.0.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/racc-1.6.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/rdoc-6.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-0.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/resolv-replace-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/rinda-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/securerandom-0.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/set-1.0.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/shellwords-0.1.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/singleton-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/strscan-3.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/syntax_suggest-1.0.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/tempfile-0.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/tmpdir-0.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/tsort-0.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/un-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/weakref-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/win32ole-1.8.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/yaml-0.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/specifications/zlib-3.0.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/matrix-0.4.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/minitest-5.14.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-ftp-0.2.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-imap-0.3.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-pop-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/net-smtp-0.3.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/power_assert-2.0.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/prime-0.1.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rake-13.2.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/rbs-2.8.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/rexml-3.2.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/rss-0.2.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/test-unit-3.5.7.gemspec
+[ruby] <Debug> Activating gem :/ruby/gems/3.2.0/specifications/typeprof-0.21.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/public_suffix-5.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/addressable-2.8.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ansi-1.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ast-2.4.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/zliby-0.0.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/yamler-0.1.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/systemu-2.6.5.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/macaddr-1.7.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/uuid-2.3.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ruby-ole-1.2.13.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/spreadsheet-1.2.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubyzip-2.3.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/simplecov_json_formatter-0.1.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/simplecov-html-0.12.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/docile-1.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/simplecov-0.22.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/unicode-display_width-2.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ruby-progressbar-1.13.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/parser-3.2.2.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-ast-1.30.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/regexp_parser-2.9.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rainbow-3.1.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/parallel-1.19.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-1.50.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-checkstyle_formatter-0.6.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rubocop-performance-1.20.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/builder-3.2.4.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/minitest-reporters-1.4.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/rchardet-1.8.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/git-1.12.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio_measure_tester-0.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/minitar-0.9.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/multipart-post-2.4.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/faraday-1.0.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/bcl-0.8.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/byebug-11.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/jaro_winkler-1.5.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/json-schema-2.7.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/mini_portile2-2.8.6.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/msgpack-1.7.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/sawyer-0.8.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/octokit-4.18.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/ruby-ll-2.1.3.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/oga-3.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio-workflow-2.4.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio-extension-0.8.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/oslg-0.3.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/osut-0.5.0.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/topolys-0.6.2.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/tbd-3.4.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/openstudio-standards-0.6.1.gemspec
+[ruby] <Debug> Activating gem :/ruby/3.2.0/specifications/sqlite3-1.7.2.gemspec
+[openstudio.workflow.OSWorkflow] <Debug> measure->name()= 'Add Wind and Stack Open Area'
+[openstudio.workflow.OSWorkflow] <Debug> Current step has 1 arguments
+[openstudio.workflow.OSWorkflow] <Info> Setting argument value 'open_area_fraction_schedule' to '{c0d67012-92a4-404a-811d-b70e0df502df}'
+[openstudio.workflow.OSWorkflow] <Debug> argumentMap={"construction": "{2671fa28-63f1-4064-b74a-9b9fb80654c6}", "delta_temp": "3", "delta_temp_schedule": "{2671fa28-63f1-4064-b74a-9b9fb80654c6}", "max_indoor_temp": "40", "max_indoor_temp_schedule": "{2671fa28-63f1-4064-b74a-9b9fb80654c6}", "max_outdoor_temp": "25.5556", "max_outdoor_temp_schedule": "{2671fa28-63f1-4064-b74a-9b9fb80654c6}", "max_wind_speed": "5.4", "min_indoor_temp": "21.67", "min_indoor_temp_schedule": "{2671fa28-63f1-4064-b74a-9b9fb80654c6}", "min_outdoor_temp": "18.3333", "min_outdoor_temp_schedule": "{2671fa28-63f1-4064-b74a-9b9fb80654c6}", "open_area_fraction_schedule": "{c0d67012-92a4-404a-811d-b70e0df502df}"}
+[openstudio.measure.OSRunner] <Info> Model contains 0 ZoneVentilation:WindandStackOpenArea objects.
+[openstudio.measure.OSRunner] <Info> Added 82 ZoneVentilation:WindandStackOpenArea objects.
+[openstudio.workflow.OSWorkflow] <Debug> Step Result: Success
+[openstudio.workflow.OSWorkflow] <Debug> Find model's weather file and update LastEpwFilePath
+[openstudio.workflow.OSWorkflow] <Debug> Search for weather file C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/files/CYP_NI_Nicosia_Aglantzia.epw
+[openstudio.workflow.OSWorkflow] <Info> Finished applying OpenStudio Measures.
+[38;2;000;128;000m#####################Returned from State OpenStudioMeasures#####################[0m
+[openstudio.workflow.OSWorkflow] <Debug> Translator - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State Translator                            │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning the translation to IDF
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Corridor 13 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Storage 4 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Corridor 4 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Storage 11 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType WC 11 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Stairs 4 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType WC 4 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Corridor 9 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Stairs 9 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Storage 9 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType WC 9 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType WC 10 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Corridor 11 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Stairs 12 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Stairs 11 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Storage 3 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Corridor 10 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Stairs 10 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Storage 10 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType WC 12 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Stairs 13 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Storage 12 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType Corridor 12 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Info> SpaceType WC 2 is not referenced by any space, it will not be translated.
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade02 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade03 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade04 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade11 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade12 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade13 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade14 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.model.SimulationControl] <Debug> You have zonal equipment and design days, and SimulationControl::DoZoneSizingCalculation is defaulted: turning on.
+[openstudio.model.SimulationControl] <Debug> You have AirLoopHVAC(s) and design day(s), and SimulationControl::DoSystemSizingCalculation is defaulted: assuming on.
+[openstudio.energyplus.ForwardTranslator] <Warn> OS_ProgramControl is not currently translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade02 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade03 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade04 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade11 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade12 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade13 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.energyplus.ForwardTranslator] <Warn> ThermalZone Facade14 1 does not have any geometry or loads associated with it. It will not be translated
+[openstudio.workflow.OSWorkflow] <Info> Successfully translated to IDF
+[38;2;000;128;000m#########################Returned from State Translator#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> EnergyPlusMeasures - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                       Starting State EnergyPlusMeasures                        │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to execute EnergyPlus Measures.
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type EnergyPlusMeasure
+[openstudio.workflow.OSWorkflow] <Info> Finished applying EnergyPlus Measures.
+[38;2;000;128;000m#####################Returned from State EnergyPlusMeasures#####################[0m
+[openstudio.workflow.OSWorkflow] <Debug> PreProcess - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State PreProcess                            │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to collect output requests from Reporting measures.
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type ReportingMeasure
+[openstudio.workflow.OSWorkflow] <Info> Finished collecting output requests from Reporting measures.
+[openstudio.workflow.OSWorkflow] <Info> Running EnergyPlus Preprocess
+[openstudio.workflow.OSWorkflow] <Info> Finished preprocess job for EnergyPlus simulation
+[openstudio.workflow.OSWorkflow] <Debug> Saved final IDF as C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/run/in.idf
+[38;2;000;128;000m#########################Returned from State PreProcess#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> EnergyPlus - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State EnergyPlus                            │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Debug> Original Directory: C:/openstudioapplication-1.8.0/bin
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Debug> Changing To run directory: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/run
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, szPath = 'C:\openstudioapplication-1.8.0\bin\openstudiolib.dll'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/bin/openstudiolib.dll
+[ApplicationPathHelpers] <Debug> getOpenStudioModule, found 'C:/openstudioapplication-1.8.0/bin/openstudiolib.dll'
+[ApplicationPathHelpers] <Debug> Searching for EnergyPlus in 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[ApplicationPathHelpers] <Debug> Found EnergyPlus at 'C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe'
+[PathHelpers] <Debug> completeAndNormalize: result = C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Info> EnergyPlus executable path is C:/openstudioapplication-1.8.0/EnergyPlus/energyplus.exe
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Info> ExpandObjects executable path is C:/openstudioapplication-1.8.0/EnergyPlus/ExpandObjects.exe
+[openstudio.workflow.OSWorkflow] <Info> Starting simulation in run directory: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/run
+[openstudio.workflow.OSWorkflow] <Info> Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\ExpandObjects.exe"'
+ExpandObjects Started.
+No expanded file generated.
+ExpandObjects Finished. Time:     0.078
+[openstudio.workflow.OSWorkflow] <Info> Running command '"C:/openstudioapplication-1.8.0\EnergyPlus\energyplus.exe" in.idf'
+EnergyPlus Starting
+EnergyPlus, Version 24.1.0-9d7789a3ac, YMD=2026.01.15 14:16
+Initializing Response Factors
+Calculating CTFs for "ASHRAE 189.1-2009 EXTROOF IEAD CLIMATEZONE 1"
+Calculating CTFs for "ASHRAE 189.1-2009 EXTWALL MASS CLIMATEZONE 1"
+Calculating CTFs for "EXTERIOR DOOR"
+Calculating CTFs for "EXTSLABCARPET 4IN CLIMATEZONE 1-8"
+Calculating CTFs for "INTERIOR CEILING"
+Calculating CTFs for "INTERIOR WALL"
+Initializing Window Optical Properties
+Initializing Solar Calculations
+Allocate Solar Module Arrays
+Initializing Zone and Enclosure Report Variables
+Initializing Surface (Shading) Report Variables
+Determining Shadowing Combinations
+Computing Window Shade Absorption Factors
+Proceeding with Initializing Solar Calculations
+Initializing Surfaces
+Initializing Outdoor environment for Surfaces
+Setting up Surface Reporting Variables
+Initializing Temperature and Flux Histories
+Initializing Window Shading
+Computing Interior Absorption Factors
+Computing Interior Diffuse Solar Absorption Factors
+Initializing Solar Heat Gains
+Initializing Internal Heat Gains
+Initializing Interior Solar Distribution
+Initializing Interior Convection Coefficients
+Gathering Information for Predefined Reporting
+Completed Initializing Surface Heat Balance
+Calculate Outside Surface Heat Balance
+Calculate Inside Surface Heat Balance
+Calculate Air Heat Balance
+Initializing HVAC
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #1 NICOSIA.AGLANTZIA ANN CLG .4% CONDNS DP=>MDB
+Warming up
+Warming up
+Warming up
+Warming up
+Performing Zone Sizing Simulation
+...for Sizing Period: #2 NICOSIA.AGLANTZIA ANN HTG 99.6% CONDNS DB
+Calculating System sizing
+...for Sizing Period: #1 NICOSIA.AGLANTZIA ANN CLG .4% CONDNS DP=>MDB
+Calculating System sizing
+...for Sizing Period: #2 NICOSIA.AGLANTZIA ANN HTG 99.6% CONDNS DB
+Adjusting Air System Sizing
+Adjusting Standard 62.1 Ventilation Sizing
+Initializing Simulation
+Reporting Surfaces
+Beginning Primary Simulation
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Warming up {5}
+Starting Simulation at 08/21 for NICOSIA.AGLANTZIA ANN CLG .4% CONDNS DP=>MDB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Starting Simulation at 03/21 for NICOSIA.AGLANTZIA ANN HTG 99.6% CONDNS DB
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Starting Simulation at 01/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=01/21/2006
+Continuing Simulation at 01/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=02/10/2006
+Continuing Simulation at 02/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/02/2006
+Continuing Simulation at 03/02/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=03/22/2006
+Continuing Simulation at 03/22/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=04/11/2006
+Continuing Simulation at 04/11/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/01/2006
+Continuing Simulation at 05/01/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=05/21/2006
+Continuing Simulation at 05/21/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/10/2006
+Continuing Simulation at 06/10/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=06/30/2006
+Continuing Simulation at 06/30/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=07/20/2006
+Continuing Simulation at 07/20/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/09/2006
+Continuing Simulation at 08/09/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=08/29/2006
+Continuing Simulation at 08/29/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=09/18/2006
+Continuing Simulation at 09/18/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/08/2006
+Continuing Simulation at 10/08/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=10/28/2006
+Continuing Simulation at 10/28/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=11/17/2006
+Continuing Simulation at 11/17/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/07/2006
+Continuing Simulation at 12/07/2006 for RUN PERIOD 1
+Updating Shadowing Calculations, Start Date=12/27/2006
+Continuing Simulation at 12/27/2006 for RUN PERIOD 1
+Writing tabular output file results using HTML format.
+Computing Life Cycle Costs and Reporting
+Writing final SQL reports
+EnergyPlus Run Time=00hr 00min 56.29sec
+EnergyPlus Completed Successfully.
+[openstudio.workflow.OSWorkflow] <Info> EnergyPlus returned '0'
+RunEnergyPlus: Completed Successfully with [38;2;255;000;000m0 Fatal Errors, [0m[38;2;255;165;000m0 Severe Errors, [0m[38;2;255;255;000m39 Warnings.[0m
+[openstudio.workflow.OSWorkflow] <Info> EnergyPlus finished with 92 warnings and 0 severe errors
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Info> Removing any copied EnergyPlus files
+[openstudio.OSWorkflow.prepareEnergyPlusDir] <Debug> Changing Current Directory back to: C:/openstudioapplication-1.8.0/bin
+[38;2;000;128;000m#########################Returned from State EnergyPlus#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> ReportingMeasures - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                        Starting State ReportingMeasures                        │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning to execute Reporting Measures.
+[openstudio.workflow.OSWorkflow] <Debug> Finding measures of type ReportingMeasure
+[openstudio.workflow.OSWorkflow] <Info> Finished applying Reporting Measures.
+[38;2;000;128;000m#####################Returned from State ReportingMeasures######################[0m
+[openstudio.workflow.OSWorkflow] <Debug> PostProcess - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                           Starting State PostProcess                           │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Gathering reports
+[openstudio.workflow.Util] <Info> Run directory: C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/run
+[openstudio.workflow.Util] <Info> Reports directoryC:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources
+[openstudio.workflow.Util] <Info> Saving EnergyPlus HTML report to C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/reports/eplustbl.html
+[openstudio.workflow.Util] <Info> Removing empty directory C:/Users/PFB63~1.PAP/AppData/Local/Temp/osmodel-19f9-40e2-3a74-96ae-1768476995-0/resources/run/000_AddWindAndStackOpenArea
+[openstudio.workflow.OSWorkflow] <Info> Finished gathering reports
+[38;2;000;128;000m########################Returned from State PostProcess#########################[0m
+[openstudio.workflow.OSWorkflow] <Debug> Cleanup - selected = true
+[38;2;000;128;000m
+┌────────────────────────────────────────────────────────────────────────────────┐
+│                             Starting State Cleanup                             │
+└────────────────────────────────────────────────────────────────────────────────┘[0m
+[openstudio.workflow.OSWorkflow] <Info> Beginning cleanup of the run directory
+[openstudio.workflow.OSWorkflow] <Info> Finished cleanup of the run directory
+[38;2;000;128;000m##########################Returned from State Cleanup###########################[0m
