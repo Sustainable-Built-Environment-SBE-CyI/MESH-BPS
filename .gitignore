@@ -1,0 +1,10 @@
+# generated simulation output
+runs_2y/
+**/run/
+**/generated_files/
+**/__pycache__/
+optimisation/work/
+optimisation/results/cache_*.csv
+eplusout*
+*.sql
+*.dwg

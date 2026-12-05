@@ -1,0 +1,97 @@
+{
+  "properties": {
+    "thickness": 0.0538,
+    "conductivity": 0.1562,
+    "density": 175.4,
+    "specific_heat": 1925.0,
+    "heating_sizing_factor": 1.635,
+    "cooling_sizing_factor": 1.156
+  },
+  "mse": 6.6359277714508345,
+  "rmse": 2.5760294585758983,
+  "objective": 8.737124765077251,
+  "current_objective": 10.528443301101799,
+  "weights": {
+    "mse": 1.0,
+    "energy": 1.0,
+    "unmet": 1.0,
+    "unmet_floor_h": 10
+  },
+  "energy_kWh": 3463.2415580337947,
+  "unmet_h": 38.49999999999999,
+  "current_energy_kWh": 3041.407483657601,
+  "current_unmet_h": 40.0,
+  "current_properties": {
+    "thickness": 0.027,
+    "conductivity": 0.03,
+    "density": 43.0,
+    "specific_heat": 1210.0,
+    "heating_sizing_factor": 1.25,
+    "cooling_sizing_factor": 1.15
+  },
+  "current_mse": 8.528443301101799,
+  "current_rmse": 2.9203498593664765,
+  "derived_optimised": {
+    "R_value [m2K/W]": 0.34443021766965426,
+    "areal heat capacity [kJ/m2K]": 18.165301
+  },
+  "derived_current": {
+    "R_value [m2K/W]": 0.9,
+    "areal heat capacity [kJ/m2K]": 1.40481
+  },
+  "parameters_at_bounds": [],
+  "bounds": {
+    "thickness": [
+      0.01,
+      0.1
+    ],
+    "conductivity": [
+      0.02,
+      0.2
+    ],
+    "density": [
+      20,
+      200
+    ],
+    "specific_heat": [
+      800,
+      2000
+    ],
+    "heating_sizing_factor": [
+      1.0,
+      2.0
+    ],
+    "cooling_sizing_factor": [
+      1.0,
+      2.0
+    ]
+  },
+  "ga": {
+    "population": 4,
+    "generations": 1,
+    "elite": 2,
+    "tournament": 3,
+    "crossover_probability": 0.9,
+    "blx_alpha": 0.3,
+    "mutation_sigma": 0.15,
+    "patience": 8,
+    "jobs": 4,
+    "seed": 1
+  },
+  "periods": [
+    {
+      "name": "dec2023",
+      "csv": "sensor_measurements6.csv",
+      "start": "2023-12-04",
+      "end": "2023-12-12"
+    },
+    {
+      "name": "julaug2024",
+      "csv": "sensor_measurements13.csv",
+      "start": "2024-07-24",
+      "end": "2024-08-07"
+    }
+  ],
+  "experimental_utc_offset_hours": 2,
+  "data_signature": "917087959d48"
+}

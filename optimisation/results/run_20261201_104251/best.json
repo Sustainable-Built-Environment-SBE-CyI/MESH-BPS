@@ -1,0 +1,73 @@
+{
+  "properties": {
+    "thickness": 0.076,
+    "conductivity": 0.1438,
+    "density": 125.2,
+    "specific_heat": 1626.0
+  },
+  "mse": 10.330938106615037,
+  "rmse": 3.214177671911594,
+  "current_properties": {
+    "thickness": 0.03,
+    "conductivity": 0.03,
+    "density": 48.0,
+    "specific_heat": 1500.0
+  },
+  "current_mse": 14.802930322783395,
+  "current_rmse": 3.847457644053199,
+  "derived_optimised": {
+    "R_value [m2K/W]": 0.5285118219749652,
+    "areal heat capacity [kJ/m2K]": 15.4717152
+  },
+  "derived_current": {
+    "R_value [m2K/W]": 1.0,
+    "areal heat capacity [kJ/m2K]": 2.16
+  },
+  "parameters_at_bounds": [],
+  "bounds": {
+    "thickness": [
+      0.01,
+      0.1
+    ],
+    "conductivity": [
+      0.02,
+      0.2
+    ],
+    "density": [
+      20,
+      200
+    ],
+    "specific_heat": [
+      800,
+      2000
+    ]
+  },
+  "ga": {
+    "population": 8,
+    "generations": 2,
+    "elite": 2,
+    "tournament": 3,
+    "crossover_probability": 0.9,
+    "blx_alpha": 0.3,
+    "mutation_sigma": 0.15,
+    "patience": 8,
+    "jobs": 8,
+    "seed": 1
+  },
+  "periods": [
+    {
+      "name": "dec2023",
+      "csv": "sensor_measurements6.csv",
+      "start": "2023-12-04",
+      "end": "2023-12-12"
+    },
+    {
+      "name": "julaug2024",
+      "csv": "sensor_measurements13.csv",
+      "start": "2024-07-24",
+      "end": "2024-08-07"
+    }
+  ],
+  "experimental_utc_offset_hours": 2,
+  "data_signature": "212c2f368176"
+}

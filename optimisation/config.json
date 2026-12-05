@@ -1,0 +1,117 @@
+{
+  "material": "I01 25mm insulation board",
+  "models": {
+    "mesh": "Prefab2_Mesh_multizonefacade",
+    "without": "Prefab2_withoutMesh1"
+  },
+  "calibration_model": "mesh",
+  "parameters": {
+    "thickness": {
+      "optimise": true,
+      "min": 0.01,
+      "max": 0.1
+    },
+    "conductivity": {
+      "optimise": true,
+      "min": 0.02,
+      "max": 0.2
+    },
+    "density": {
+      "optimise": true,
+      "min": 20,
+      "max": 200
+    },
+    "specific_heat": {
+      "optimise": true,
+      "min": 800,
+      "max": 2000
+    },
+    "thermal_absorptance": {
+      "optimise": false,
+      "min": 0.1,
+      "max": 0.95
+    },
+    "solar_absorptance": {
+      "optimise": false,
+      "min": 0.1,
+      "max": 0.95
+    },
+    "visible_absorptance": {
+      "optimise": false,
+      "min": 0.1,
+      "max": 0.95
+    },
+    "heating_sizing_factor": {
+      "optimise": true,
+      "min": 1.0,
+      "max": 2.0
+    },
+    "cooling_sizing_factor": {
+      "optimise": true,
+      "min": 1.0,
+      "max": 2.0
+    }
+  },
+  "periods": [
+    {
+      "name": "dec2023",
+      "csv": "sensor_measurements6.csv",
+      "start": "2023-12-04",
+      "end": "2023-12-12"
+    },
+    {
+      "name": "julaug2024",
+      "csv": "sensor_measurements13.csv",
+      "start": "2024-07-24",
+      "end": "2024-08-07"
+    }
+  ],
+  "spinup_days": 14,
+  "weather_file": "CYP_NI_Nicosia_Aglantzia_ERA5_{year}.epw",
+  "experimental_dir": "../../mesh_control_algo_Data",
+  "experimental_utc_offset_hours": 2,
+  "sensor_positions": {
+    "EASTTOP": [
+      12,
+      17,
+      19
+    ],
+    "EASTBOTTOM": [
+      13,
+      14,
+      15,
+      16,
+      18
+    ],
+    "SOUTHTOP": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "SOUTHBOTTOM": [
+      6,
+      8
+    ]
+  },
+  "ga": {
+    "population": 24,
+    "generations": 25,
+    "elite": 2,
+    "tournament": 3,
+    "crossover_probability": 0.9,
+    "blx_alpha": 0.3,
+    "mutation_sigma": 0.15,
+    "patience": 8,
+    "jobs": 4,
+    "seed": 1
+  },
+  "objective": {
+    "mse": 1.0,
+    "energy": 1.0,
+    "unmet": 1.0,
+    "unmet_floor_h": 10
+  }
+}

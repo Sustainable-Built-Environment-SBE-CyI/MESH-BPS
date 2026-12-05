@@ -1,0 +1,52 @@
+{
+  "properties": {
+    "thickness": 0.0568,
+    "conductivity": 0.1986,
+    "density": 200.0,
+    "specific_heat": 2000.0,
+    "heating_sizing_factor": 1.0,
+    "cooling_sizing_factor": 1.75
+  },
+  "objective": 8.378496119551718,
+  "current_objective": 10.528443301101799,
+  "mse": 6.427026126470272,
+  "current_mse": 8.528443301101799,
+  "energy_kWh": 3641.4872971660475,
+  "current_energy_kWh": 3041.407483657601,
+  "unmet_h": 30.166666666666664,
+  "current_unmet_h": 40.0,
+  "weights": {
+    "mse": 1.0,
+    "energy": 1.0,
+    "unmet": 1.0,
+    "unmet_floor_h": 10
+  },
+  "derived_optimised": {
+    "R_value [m2K/W]": 0.28600201409869086,
+    "areal heat capacity [kJ/m2K]": 22.72
+  },
+  "derived_current": {
+    "R_value [m2K/W]": 0.9,
+    "areal heat capacity [kJ/m2K]": 1.40481
+  },
+  "material_at_bounds": [
+    "conductivity",
+    "density",
+    "specific_heat"
+  ],
+  "periods": [
+    {
+      "name": "dec2023",
+      "csv": "sensor_measurements6.csv",
+      "start": "2023-12-04",
+      "end": "2023-12-12"
+    },
+    {
+      "name": "julaug2024",
+      "csv": "sensor_measurements13.csv",
+      "start": "2024-07-24",
+      "end": "2024-08-07"
+    }
+  ],
+  "data_signature": "917087959d48"
+}
