@@ -12,7 +12,7 @@ Examples
 import argparse, json, sys
 from pathlib import Path
 
-from common import FIELDS, HERE, ROOT, Problem, load_config, read_material, set_material
+from common import FIELDS, HERE, MDIR, ROOT, Problem, load_config, read_material, set_material
 
 
 def write_models(cfg, props, which, out_dir, suffix="custom"):
@@ -24,7 +24,7 @@ def write_models(cfg, props, which, out_dir, suffix="custom"):
     written = []
     for key in which:
         name = cfg["models"][key]
-        text = (ROOT / f"{name}.osm").read_text(encoding="utf-8")
+        text = (MDIR / f"{name}.osm").read_text(encoding="utf-8")
         new = set_material(text, "OS:Material", cfg["material"], props)
         path = out_dir / f"{name}_{suffix}.osm"
         path.write_text(new, encoding="utf-8")
@@ -58,7 +58,7 @@ def main():
 
     if args.show:
         for key in which:
-            text = (ROOT / f"{cfg['models'][key]}.osm").read_text(encoding="utf-8")
+            text = (MDIR / f"{cfg['models'][key]}.osm").read_text(encoding="utf-8")
             print(cfg["models"][key], read_material(text, "OS:Material", cfg["material"]))
         return
 

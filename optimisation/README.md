@@ -1,6 +1,6 @@
 # Calibration of "I01 25mm insulation board"
 
-Run from the project folder. The original `.osm` files are only read.
+Run from the repository root. The original `.osm` files (in `models/`) are only read.
 
 ## 1. Set the material yourself
 

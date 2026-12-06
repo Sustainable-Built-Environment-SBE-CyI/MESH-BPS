@@ -7,9 +7,10 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent                      # project folder with the .osm files
+ROOT = HERE.parent                      # repository root
+MDIR = ROOT / "models"                  # <name>.osm + <name>/ (workflow.osw, measures)
 WORK = HERE / "work"                    # temporary simulation files
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 from run_two_years import OPENSTUDIO, set_calendar_year   # noqa: E402  (reuse the existing project code)
 
 ENERGYPLUS = Path(os.environ.get("ENERGYPLUS_EXE", OPENSTUDIO.parent.parent / "EnergyPlus" / "energyplus.exe"))
@@ -148,7 +149,7 @@ def clean_dir(path):
 
 
 def epw_for(cfg, year):
-    epw = ROOT / cfg["weather_file"].format(year=year)
+    epw = ROOT / "weather" / cfg["weather_file"].format(year=year)
     if not epw.exists():
         raise FileNotFoundError(f"{epw} (create it with make_era5_epw.py)")
     return epw
@@ -164,8 +165,8 @@ def prepare_base(cfg, period):
     if start.year != end.year:
         raise ValueError(f"period {period['name']}: spin-up + period must lie within one calendar year")
     epw = epw_for(cfg, end.year)
-    osm_path, osw_path = ROOT / f"{model}.osm", ROOT / model / "workflow.osw"
-    measures = sorted(f for f in (ROOT / model / "measures").rglob("*") if f.suffix in (".rb", ".csv"))
+    osm_path, osw_path = MDIR / f"{model}.osm", MDIR / model / "workflow.osw"
+    measures = sorted(f for f in (MDIR / model / "measures").rglob("*") if f.suffix in (".rb", ".csv"))
     digest = hashlib.sha1()
     for f in [osm_path, osw_path, epw, *measures]:
         digest.update(f.read_bytes())
@@ -188,7 +189,7 @@ def prepare_base(cfg, period):
     steps = json.loads(osw_path.read_text(encoding="utf-8"))["steps"]
     (tmp / "workflow.osw").write_text(json.dumps(
         {"seed_file": "model.osm", "weather_file": epw.name, "file_paths": [str(tmp)],
-         "measure_paths": [str(ROOT / model / "measures")], "steps": steps}, indent=2), encoding="utf-8")
+         "measure_paths": [str(MDIR / model / "measures")], "steps": steps}, indent=2), encoding="utf-8")
     with open(tmp / "openstudio_cli.log", "w", encoding="utf-8") as log:
         code = subprocess.run([str(OPENSTUDIO), "run", "-w", str(tmp / "workflow.osw")],
                               cwd=tmp, stdout=log, stderr=subprocess.STDOUT).returncode
@@ -308,7 +309,7 @@ class Problem:
         self.cfg = cfg
         self.exp = {p["name"]: load_experiment(cfg, p) for p in cfg["periods"]}
         self.base = {p["name"]: prepare_base(cfg, p) for p in cfg["periods"]}
-        osm = (ROOT / f"{cfg['models'][cfg['calibration_model']]}.osm").read_text(encoding="utf-8")
+        osm = (MDIR / f"{cfg['models'][cfg['calibration_model']]}.osm").read_text(encoding="utf-8")
         self.current = {**read_material(osm, "OS:Material", cfg["material"]), **read_sizing(osm)}
         self.reference = None            # (energy kWh, unmet h) of the current model, set by set_reference()
         data = hashlib.sha1("".join(b["key"] for b in self.base.values()).encode())
