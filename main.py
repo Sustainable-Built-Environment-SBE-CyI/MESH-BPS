@@ -39,6 +39,7 @@ POST = [
     ("adiabatic", FIG / "plots_cutwalls_ground_intakes.py"),
     ("adiabatic", FIG / "plots_airspeed_current_design.py"),
     ("adiabatic", FIG / "plots_airspeed_ground_intakes.py"),
+    ("adiabatic", FIG / "plot_comfort_comparison.py"),
 ]
 # before/after table; needs the earlier (pre-equal-insulation) runs, which are not part of this folder
 OPTIONAL = [("both", ROOT / "summary_whole_building.py", ROOT.parent / "runs_2y")]

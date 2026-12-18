@@ -1394,7 +1394,11 @@ OS:People:Definition,
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
   Yes,                                    !- Enable ASHRAE 55 Comfort Warnings
-  EnclosureAveraged;                      !- Mean Radiant Temperature Calculation Type
+  EnclosureAveraged,                      !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger,                                 !- Thermal Comfort Model Type 2
+  Fanger,                                 !- Thermal Comfort Model Type 3
+  Fanger;                                 !- Thermal Comfort Model Type 4
 
 OS:People:Definition,
   {91dbcda0-649a-4786-90b7-b2b10aac32ea}, !- Handle
@@ -1406,7 +1410,10 @@ OS:People:Definition,
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
-  Yes;                                    !- Enable ASHRAE 55 Comfort Warnings
+  Yes,                                    !- Enable ASHRAE 55 Comfort Warnings
+  ,                                       !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger;                                 !- Thermal Comfort Model Type 2
 
 OS:People:Definition,
   {bf26b43c-771f-4cff-aa3a-72a62c9fe33d}, !- Handle
@@ -1418,7 +1425,10 @@ OS:People:Definition,
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
-  Yes;                                    !- Enable ASHRAE 55 Comfort Warnings
+  Yes,                                    !- Enable ASHRAE 55 Comfort Warnings
+  ,                                       !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger;                                 !- Thermal Comfort Model Type 2
 
 OS:People:Definition,
   {d0da6ff0-3d63-4092-8b14-f7cc7ce38684}, !- Handle
@@ -1430,7 +1440,10 @@ OS:People:Definition,
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
-  No;                                     !- Enable ASHRAE 55 Comfort Warnings
+  No,                                     !- Enable ASHRAE 55 Comfort Warnings
+  ,                                       !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger;                                 !- Thermal Comfort Model Type 2
 
 OS:Lights:Definition,
   {ae7951ff-4588-493f-bd54-60beb48a0673}, !- Handle
@@ -1589,11 +1602,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {3c0f0e51-4d3d-410a-a312-e28bd3e9c7fb}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Clothing Insulation Schedule Name
+  {726dbbe8-eb49-4ea0-8bdd-7009cc506d4c}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1604,11 +1617,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {3c0f0e51-4d3d-410a-a312-e28bd3e9c7fb}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Clothing Insulation Schedule Name
+  {726dbbe8-eb49-4ea0-8bdd-7009cc506d4c}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1619,11 +1632,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {3c0f0e51-4d3d-410a-a312-e28bd3e9c7fb}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Clothing Insulation Schedule Name
+  {726dbbe8-eb49-4ea0-8bdd-7009cc506d4c}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1634,11 +1647,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {3c0f0e51-4d3d-410a-a312-e28bd3e9c7fb}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Clothing Insulation Schedule Name
+  {726dbbe8-eb49-4ea0-8bdd-7009cc506d4c}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1649,11 +1662,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {3c0f0e51-4d3d-410a-a312-e28bd3e9c7fb}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Clothing Insulation Schedule Name
+  {726dbbe8-eb49-4ea0-8bdd-7009cc506d4c}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:Lights,
@@ -16382,7 +16395,7 @@ OS:Space,
 
 OS:Space,
   {cdd49a29-8c23-4f4d-83c7-1702a9b0193d}, !- Handle
-  Facade18,                                 !- Name
+  Facade18,                               !- Name
   {c13e9312-ad37-4238-aed6-b07b0e6ebe38}, !- Space Type Name
   ,                                       !- Default Construction Set Name
   ,                                       !- Default Schedule Set Name
@@ -16398,7 +16411,7 @@ OS:Space,
 
 OS:Space,
   {a202bee6-b3e2-45c7-b408-269c93217e60}, !- Handle
-  Facade19,                                 !- Name
+  Facade19,                               !- Name
   {c13e9312-ad37-4238-aed6-b07b0e6ebe38}, !- Space Type Name
   ,                                       !- Default Construction Set Name
   ,                                       !- Default Schedule Set Name
@@ -16414,7 +16427,7 @@ OS:Space,
 
 OS:Space,
   {e61ad634-adf0-4d48-a3d5-7c11737f6d1f}, !- Handle
-  Facade20,                                 !- Name
+  Facade20,                               !- Name
   {c13e9312-ad37-4238-aed6-b07b0e6ebe38}, !- Space Type Name
   ,                                       !- Default Construction Set Name
   ,                                       !- Default Schedule Set Name
@@ -16430,7 +16443,7 @@ OS:Space,
 
 OS:Space,
   {74961514-b130-41fa-81ad-54869b9dcc68}, !- Handle
-  Facade21, !- Name
+  Facade21,                               !- Name
   {c13e9312-ad37-4238-aed6-b07b0e6ebe38}, !- Space Type Name
   ,                                       !- Default Construction Set Name
   ,                                       !- Default Schedule Set Name
@@ -17321,10 +17334,10 @@ OS:Material,
   {8f9cebaa-adb5-4765-9334-6b50db7bac5f}, !- Handle
   TiNOX absorber,                         !- Name
   Smooth,                                 !- Roughness
-  0.002,                                !- Thickness {m}
+  0.002,                                  !- Thickness {m}
   230,                                    !- Conductivity {W/m-K}
   2710,                                   !- Density {kg/m3}
-  900,                                 !- Specific Heat {J/kg-K}
+  900,                                    !- Specific Heat {J/kg-K}
   0.94,                                   !- Thermal Absorptance
   0.94,                                   !- Solar Absorptance
   0.94;                                   !- Visible Absorptance
@@ -17333,11 +17346,11 @@ OS:Construction,
   {aaefa2e4-629c-43ec-9cf7-20081d1db7a4}, !- Handle
   TiNOX absorber,                         !- Name
   ,                                       !- Surface Rendering Name
-  {8f9cebaa-adb5-4765-9334-6b50db7bac5f};                                  !- Layer 1
+  {8f9cebaa-adb5-4765-9334-6b50db7bac5f}; !- Layer 1
 
 OS:Surface,
   {9862bbe9-df61-4f62-9e05-eb291202b995}, !- Handle
-  Chimney absorber (glass side),                                 !- Name
+  Chimney absorber (glass side),          !- Name
   Wall,                                   !- Surface Type
   {aaefa2e4-629c-43ec-9cf7-20081d1db7a4}, !- Construction Name
   {7d60f930-b7cb-473b-8671-72d4d1f4f129}, !- Space Name
@@ -17347,14 +17360,14 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.11, -6.586057, 6.944444,
-  3.11, -6.947088, 0.055556,
-  3.89, -6.947088, 0.055556,
-  3.89, -6.586057, 6.944444;
+  3.11, -6.586057, 6.944444,              !- X,Y,Z Vertex 1 {m}
+  3.11, -6.947088, 0.055556,              !- X,Y,Z Vertex 2 {m}
+  3.89, -6.947088, 0.055556,              !- X,Y,Z Vertex 3 {m}
+  3.89, -6.586057, 6.944444;              !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {68f75d20-e6a2-4310-8698-0d01944e687b}, !- Handle
-  Chimney absorber (back side),                                 !- Name
+  Chimney absorber (back side),           !- Name
   Wall,                                   !- Surface Type
   {aaefa2e4-629c-43ec-9cf7-20081d1db7a4}, !- Construction Name
   {7d60f930-b7cb-473b-8671-72d4d1f4f129}, !- Space Name
@@ -17364,10 +17377,10 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.89, -6.586057, 6.944444,
-  3.89, -6.947088, 0.055556,
-  3.11, -6.947088, 0.055556,
-  3.11, -6.586057, 6.944444;
+  3.89, -6.586057, 6.944444,              !- X,Y,Z Vertex 1 {m}
+  3.89, -6.947088, 0.055556,              !- X,Y,Z Vertex 2 {m}
+  3.11, -6.947088, 0.055556,              !- X,Y,Z Vertex 3 {m}
+  3.11, -6.586057, 6.944444;              !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {27a17c95-b158-4cf4-90d6-f398faafb804}, !- Handle
@@ -17713,10 +17726,10 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -6.633146, 7,
-  3, -6.633146, 7,
-  3, -7, 0,
-  4, -7, 0;
+  4, -6.633146, 7,                        !- X,Y,Z Vertex 1 {m}
+  3, -6.633146, 7,                        !- X,Y,Z Vertex 2 {m}
+  3, -7, 0,                               !- X,Y,Z Vertex 3 {m}
+  4, -7, 0;                               !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {84e8d42b-a74a-4327-ac4e-10c69d9005d3}, !- Handle
@@ -17730,11 +17743,11 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -6.633146, 7,
-  4, -6, 7,
-  3.5, -6, 7,
-  3, -6, 7,
-  3, -6.633146, 7;
+  4, -6.633146, 7,                        !- X,Y,Z Vertex 1 {m}
+  4, -6, 7,                               !- X,Y,Z Vertex 2 {m}
+  3.5, -6, 7,                             !- X,Y,Z Vertex 3 {m}
+  3, -6, 7,                               !- X,Y,Z Vertex 4 {m}
+  3, -6.633146, 7;                        !- X,Y,Z Vertex 5 {m}
 
 OS:Surface,
   {df009e76-413f-4566-aeb7-3838b3faa844}, !- Handle
@@ -17748,15 +17761,15 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3, -6.633146, 7,
-  3, -6, 7,
-  3, -6, 0,
-  3, -6.633146, 0;
+  3, -6.633146, 7,                        !- X,Y,Z Vertex 1 {m}
+  3, -6, 7,                               !- X,Y,Z Vertex 2 {m}
+  3, -6, 0,                               !- X,Y,Z Vertex 3 {m}
+  3, -6.633146, 0;                        !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {41c1d153-2d56-493a-bd7f-094a0f7086f0}, !- Handle
   Chimney outlet roof,                    !- Name
-  Skylight,                          !- Sub Surface Type
+  Skylight,                               !- Sub Surface Type
   {a4942741-7e04-44c0-a153-567c96501eb2}, !- Construction Name
   {84e8d42b-a74a-4327-ac4e-10c69d9005d3}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -17764,10 +17777,10 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.88, -6.583146, 7,
-  3.88, -6.05, 7,
-  3.12, -6.05, 7,
-  3.12, -6.583146, 7;
+  3.88, -6.583146, 7,                     !- X,Y,Z Vertex 1 {m}
+  3.88, -6.05, 7,                         !- X,Y,Z Vertex 2 {m}
+  3.12, -6.05, 7,                         !- X,Y,Z Vertex 3 {m}
+  3.12, -6.583146, 7;                     !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {138c0fe0-e2bf-442e-b7b6-1049fe3980bc}, !- Handle
@@ -17781,10 +17794,10 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -6, 7,
-  4, -6.633146, 7,
-  4, -6.633146, 0,
-  4, -6, 0;
+  4, -6, 7,                               !- X,Y,Z Vertex 1 {m}
+  4, -6.633146, 7,                        !- X,Y,Z Vertex 2 {m}
+  4, -6.633146, 0,                        !- X,Y,Z Vertex 3 {m}
+  4, -6, 0;                               !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {3aa61bcf-100e-4982-8aad-ddeb7c79904e}, !- Handle
@@ -17797,10 +17810,10 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  4, -6.62, 0.3,
-  4, -6.62, 0.1,
-  4, -6.02, 0.1,
-  4, -6.02, 0.3;
+  4, -6.62, 0.3,                          !- X,Y,Z Vertex 1 {m}
+  4, -6.62, 0.1,                          !- X,Y,Z Vertex 2 {m}
+  4, -6.02, 0.1,                          !- X,Y,Z Vertex 3 {m}
+  4, -6.02, 0.3;                          !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {3a6dd72f-6cc5-4f51-b156-d9d86a42797c}, !- Handle
@@ -17814,11 +17827,11 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3, -7, 0,
-  3, -6, 0,
-  3.5, -6, 0,
-  4, -6, 0,
-  4, -7, 0;
+  3, -7, 0,                               !- X,Y,Z Vertex 1 {m}
+  3, -6, 0,                               !- X,Y,Z Vertex 2 {m}
+  3.5, -6, 0,                             !- X,Y,Z Vertex 3 {m}
+  4, -6, 0,                               !- X,Y,Z Vertex 4 {m}
+  4, -7, 0;                               !- X,Y,Z Vertex 5 {m}
 
 OS:Surface,
   {7443ac20-9f47-40d1-bb02-0c005d051493}, !- Handle
@@ -17832,10 +17845,10 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -6, 7,
-  4, -6, 7,
-  4, -6, 0,
-  3.5, -6, 0;
+  3.5, -6, 7,                             !- X,Y,Z Vertex 1 {m}
+  4, -6, 7,                               !- X,Y,Z Vertex 2 {m}
+  4, -6, 0,                               !- X,Y,Z Vertex 3 {m}
+  3.5, -6, 0;                             !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {cfd929be-9201-4ab9-b965-9ee2990ec2dd}, !- Handle
@@ -17849,10 +17862,10 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -6, 4.8768,
-  3.5, -6, 2.4384,
-  3, -6, 2.4384,
-  3, -6, 4.8768;
+  3.5, -6, 4.8768,                        !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 2.4384,                        !- X,Y,Z Vertex 2 {m}
+  3, -6, 2.4384,                          !- X,Y,Z Vertex 3 {m}
+  3, -6, 4.8768;                          !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {a5f82699-ba11-4bd2-9e62-533a9c150cd8}, !- Handle
@@ -17866,10 +17879,10 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -6, 2.4384,
-  3.5, -6, 0,
-  3, -6, 0,
-  3, -6, 2.4384;
+  3.5, -6, 2.4384,                        !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 0,                             !- X,Y,Z Vertex 2 {m}
+  3, -6, 0,                               !- X,Y,Z Vertex 3 {m}
+  3, -6, 2.4384;                          !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {b36cb2e6-4a0d-4695-b2e4-e0f813451ddf}, !- Handle
@@ -17883,10 +17896,10 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -6, 7,
-  3.5, -6, 4.8768,
-  3, -6, 4.8768,
-  3, -6, 7;
+  3.5, -6, 7,                             !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 4.8768,                        !- X,Y,Z Vertex 2 {m}
+  3, -6, 4.8768,                          !- X,Y,Z Vertex 3 {m}
+  3, -6, 7;                               !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {05ea14a7-462e-454d-8655-aa6fb0880979}, !- Handle
@@ -19487,10 +19500,10 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 4.4384,
-  4, -5.5, 4.4384,
-  4, -5.5, 0,
-  3.5, -5.5, 0;
+  3.5, -5.5, 4.4384,                      !- X,Y,Z Vertex 1 {m}
+  4, -5.5, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  4, -5.5, 0,                             !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 0;                           !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {590a5a39-6b15-49b6-b319-9b2cdaf851a9}, !- Handle
@@ -19498,16 +19511,16 @@ OS:Surface,
   RoofCeiling,                            !- Surface Type
   {0918e850-3135-41a7-b3fb-2c3490f85247}, !- Construction Name
   {a8cefb53-3cfb-4b41-9185-7baff6156e97}, !- Space Name
-  Adiabatic, !- Outside Boundary Condition
-  , !- Outside Boundary Condition Object
-  NoSun, !- Sun Exposure
-  NoWind, !- Wind Exposure
+  Adiabatic,                              !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 4.4384,
-  3.5, -6, 4.4384,
-  4, -6, 4.4384,
-  4, -5.5, 4.4384;
+  3.5, -5.5, 4.4384,                      !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  4, -6, 4.4384,                          !- X,Y,Z Vertex 3 {m}
+  4, -5.5, 4.4384;                        !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {cea47e60-f09c-47e3-8593-0aae5aaa120b}, !- Handle
@@ -19521,10 +19534,10 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -6, 4.4384,
-  3.5, -6, 4.4384,
-  3.5, -6, 0,
-  4, -6, 0;
+  4, -6, 4.4384,                          !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  3.5, -6, 0,                             !- X,Y,Z Vertex 3 {m}
+  4, -6, 0;                               !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {bee70264-973c-4f3d-8226-9fc04c341d25}, !- Handle
@@ -19538,10 +19551,10 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -5.5, 4.4384,
-  4, -6, 4.4384,
-  4, -6, 0,
-  4, -5.5, 0;
+  4, -5.5, 4.4384,                        !- X,Y,Z Vertex 1 {m}
+  4, -6, 4.4384,                          !- X,Y,Z Vertex 2 {m}
+  4, -6, 0,                               !- X,Y,Z Vertex 3 {m}
+  4, -5.5, 0;                             !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {2bbb443e-7ac6-4da7-a7d2-b2af05f4c910}, !- Handle
@@ -19555,10 +19568,10 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 4.4384,
-  3.5, -5.5, 2.4384,
-  3.5, -6, 2.4384,
-  3.5, -6, 4.4384;
+  3.5, -5.5, 4.4384,                      !- X,Y,Z Vertex 1 {m}
+  3.5, -5.5, 2.4384,                      !- X,Y,Z Vertex 2 {m}
+  3.5, -6, 2.4384,                        !- X,Y,Z Vertex 3 {m}
+  3.5, -6, 4.4384;                        !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {e32e1d52-f8b0-4cb7-99f6-2896c697587a}, !- Handle
@@ -19840,10 +19853,10 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -6, 4.4384,
-  3.5, -6, 2.4384,
-  3.5, -5.5, 2.4384,
-  3.5, -5.5, 4.4384;
+  3.5, -6, 4.4384,                        !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 2.4384,                        !- X,Y,Z Vertex 2 {m}
+  3.5, -5.5, 2.4384,                      !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 4.4384;                      !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {bc1014f2-8c34-4674-bc3d-f9d9d34fcbaf}, !- Handle
@@ -23698,215 +23711,213 @@ OS:Schedule:Day,
   0,                                      !- Minute 1
   0;                                      !- Value Until Time 1
 
-
-
 OS:Surface,
   {c9cd4cac-218f-456d-bd3c-486d8b18ad42}, !- Handle
-  Facade18 floor,                                 !- Name
-  Floor,                                 !- Surface Type
+  Facade18 floor,                         !- Name
+  Floor,                                  !- Surface Type
   ,                                       !- Construction Name
   {cdd49a29-8c23-4f4d-83c7-1702a9b0193d}, !- Space Name
-  Ground,                                   !- Outside Boundary Condition
+  Ground,                                 !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
   NoSun,                                  !- Sun Exposure
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  -1.5, -6, 4.4384,
-  0, -6, 4.4384,
-  0, -6.5, 4.4384,
-  -1.5, -6.5, 4.4384;
+  -1.5, -6, 4.4384,                       !- X,Y,Z Vertex 1 {m}
+  0, -6, 4.4384,                          !- X,Y,Z Vertex 2 {m}
+  0, -6.5, 4.4384,                        !- X,Y,Z Vertex 3 {m}
+  -1.5, -6.5, 4.4384;                     !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {7ec53a4d-6d06-4404-aa7f-4cc38e11999c}, !- Handle
-  Facade18 roof,                                 !- Name
-  RoofCeiling,                                 !- Surface Type
+  Facade18 roof,                          !- Name
+  RoofCeiling,                            !- Surface Type
   ,                                       !- Construction Name
   {cdd49a29-8c23-4f4d-83c7-1702a9b0193d}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  -1.5, -6.5, 5,
-  0, -6.5, 5,
-  0, -6, 5,
-  -1.5, -6, 5;
+  -1.5, -6.5, 5,                          !- X,Y,Z Vertex 1 {m}
+  0, -6.5, 5,                             !- X,Y,Z Vertex 2 {m}
+  0, -6, 5,                               !- X,Y,Z Vertex 3 {m}
+  -1.5, -6, 5;                            !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {ef5b99e8-8369-45e0-b57e-1203ab69edb6}, !- Handle
-  Facade18 wall c0,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade18 wall c0,                       !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {cdd49a29-8c23-4f4d-83c7-1702a9b0193d}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  -1.5, -6.5, 4.4384,
-  0, -6.5, 4.4384,
-  0, -6.5, 5,
-  -1.5, -6.5, 5;
+  -1.5, -6.5, 4.4384,                     !- X,Y,Z Vertex 1 {m}
+  0, -6.5, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  0, -6.5, 5,                             !- X,Y,Z Vertex 3 {m}
+  -1.5, -6.5, 5;                          !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {e0a34c54-92c2-4022-996b-3457f3b6d0c3}, !- Handle
-  Facade18 wall c1,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade18 wall c1,                       !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {cdd49a29-8c23-4f4d-83c7-1702a9b0193d}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  -1.5, -6, 5,
-  0, -6, 5,
-  0, -6, 4.4384,
-  -1.5, -6, 4.4384;
+  -1.5, -6, 5,                            !- X,Y,Z Vertex 1 {m}
+  0, -6, 5,                               !- X,Y,Z Vertex 2 {m}
+  0, -6, 4.4384,                          !- X,Y,Z Vertex 3 {m}
+  -1.5, -6, 4.4384;                       !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {76218094-f0a8-442c-9085-fe64f99e94c6}, !- Handle
-  Facade18 end wall a0,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade18 end wall a0,                   !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {cdd49a29-8c23-4f4d-83c7-1702a9b0193d}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  -1.5, -6.5, 5,
-  -1.5, -6, 5,
-  -1.5, -6, 4.4384,
-  -1.5, -6.5, 4.4384;
+  -1.5, -6.5, 5,                          !- X,Y,Z Vertex 1 {m}
+  -1.5, -6, 5,                            !- X,Y,Z Vertex 2 {m}
+  -1.5, -6, 4.4384,                       !- X,Y,Z Vertex 3 {m}
+  -1.5, -6.5, 4.4384;                     !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {f67e05b1-7eb3-43be-990d-e95aa0d8875d}, !- Handle
-  Facade18 end wall a1,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade18 end wall a1,                   !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {cdd49a29-8c23-4f4d-83c7-1702a9b0193d}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  0, -6.5, 4.4384,
-  0, -6, 4.4384,
-  0, -6, 5,
-  0, -6.5, 5;
+  0, -6.5, 4.4384,                        !- X,Y,Z Vertex 1 {m}
+  0, -6, 4.4384,                          !- X,Y,Z Vertex 2 {m}
+  0, -6, 5,                               !- X,Y,Z Vertex 3 {m}
+  0, -6.5, 5;                             !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {2db9f05f-1084-4bdb-9a52-6fe47d67515a}, !- Handle
-  Facade19 floor,                                 !- Name
-  Floor,                                 !- Surface Type
+  Facade19 floor,                         !- Name
+  Floor,                                  !- Surface Type
   ,                                       !- Construction Name
   {a202bee6-b3e2-45c7-b408-269c93217e60}, !- Space Name
-  Ground,                                   !- Outside Boundary Condition
+  Ground,                                 !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
   NoSun,                                  !- Sun Exposure
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  1, -6, 4.4384,
-  3, -6, 4.4384,
-  3, -6.5, 4.4384,
-  1, -6.5, 4.4384;
+  1, -6, 4.4384,                          !- X,Y,Z Vertex 1 {m}
+  3, -6, 4.4384,                          !- X,Y,Z Vertex 2 {m}
+  3, -6.5, 4.4384,                        !- X,Y,Z Vertex 3 {m}
+  1, -6.5, 4.4384;                        !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {a52f6893-ae21-436b-8f64-e3c4baeacd65}, !- Handle
-  Facade19 roof,                                 !- Name
-  RoofCeiling,                                 !- Surface Type
+  Facade19 roof,                          !- Name
+  RoofCeiling,                            !- Surface Type
   ,                                       !- Construction Name
   {a202bee6-b3e2-45c7-b408-269c93217e60}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  1, -6.5, 5,
-  3, -6.5, 5,
-  3, -6, 5,
-  1, -6, 5;
+  1, -6.5, 5,                             !- X,Y,Z Vertex 1 {m}
+  3, -6.5, 5,                             !- X,Y,Z Vertex 2 {m}
+  3, -6, 5,                               !- X,Y,Z Vertex 3 {m}
+  1, -6, 5;                               !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {373fed63-f67c-4fc3-9358-df895157ce0e}, !- Handle
-  Facade19 wall c0,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade19 wall c0,                       !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {a202bee6-b3e2-45c7-b408-269c93217e60}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  1, -6.5, 4.4384,
-  3, -6.5, 4.4384,
-  3, -6.5, 5,
-  1, -6.5, 5;
+  1, -6.5, 4.4384,                        !- X,Y,Z Vertex 1 {m}
+  3, -6.5, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  3, -6.5, 5,                             !- X,Y,Z Vertex 3 {m}
+  1, -6.5, 5;                             !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {162954fc-b907-4c60-8ffb-f1d6c6ef67a9}, !- Handle
-  Facade19 wall c1,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade19 wall c1,                       !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {a202bee6-b3e2-45c7-b408-269c93217e60}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  1, -6, 5,
-  3, -6, 5,
-  3, -6, 4.4384,
-  1, -6, 4.4384;
+  1, -6, 5,                               !- X,Y,Z Vertex 1 {m}
+  3, -6, 5,                               !- X,Y,Z Vertex 2 {m}
+  3, -6, 4.4384,                          !- X,Y,Z Vertex 3 {m}
+  1, -6, 4.4384;                          !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {e0c5b0d9-cc2b-4268-baf9-d9efae432eb0}, !- Handle
-  Facade19 end wall a0,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade19 end wall a0,                   !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {a202bee6-b3e2-45c7-b408-269c93217e60}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  1, -6.5, 5,
-  1, -6, 5,
-  1, -6, 4.4384,
-  1, -6.5, 4.4384;
+  1, -6.5, 5,                             !- X,Y,Z Vertex 1 {m}
+  1, -6, 5,                               !- X,Y,Z Vertex 2 {m}
+  1, -6, 4.4384,                          !- X,Y,Z Vertex 3 {m}
+  1, -6.5, 4.4384;                        !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {bdeb2b9b-d1a5-4fc3-b970-db8937cb45e8}, !- Handle
-  Facade19 end wall a1,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade19 end wall a1,                   !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {a202bee6-b3e2-45c7-b408-269c93217e60}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3, -6.5, 4.4384,
-  3, -6, 4.4384,
-  3, -6, 5,
-  3, -6.5, 5;
+  3, -6.5, 4.4384,                        !- X,Y,Z Vertex 1 {m}
+  3, -6, 4.4384,                          !- X,Y,Z Vertex 2 {m}
+  3, -6, 5,                               !- X,Y,Z Vertex 3 {m}
+  3, -6.5, 5;                             !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {f8279b27-f9bd-417d-a014-cdb8bdcedae0}, !- Handle
-  Facade19 damper a1,                                 !- Name
+  Facade19 damper a1,                     !- Name
   OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {bdeb2b9b-d1a5-4fc3-b970-db8937cb45e8}, !- Surface Name
@@ -23915,117 +23926,117 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3, -6.48, 4.490939,
-  3, -6.02, 4.490939,
-  3, -6.02, 4.947461,
-  3, -6.48, 4.947461;
+  3, -6.48, 4.490939,                     !- X,Y,Z Vertex 1 {m}
+  3, -6.02, 4.490939,                     !- X,Y,Z Vertex 2 {m}
+  3, -6.02, 4.947461,                     !- X,Y,Z Vertex 3 {m}
+  3, -6.48, 4.947461;                     !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {d7fb71d8-3c6d-41c1-9671-315a5df77071}, !- Handle
-  Facade20 floor,                                 !- Name
-  Floor,                                 !- Surface Type
+  Facade20 floor,                         !- Name
+  Floor,                                  !- Surface Type
   ,                                       !- Construction Name
   {e61ad634-adf0-4d48-a3d5-7c11737f6d1f}, !- Space Name
-  Ground,                                   !- Outside Boundary Condition
+  Ground,                                 !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
   NoSun,                                  !- Sun Exposure
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 4.4384,
-  3.5, -4, 4.4384,
-  4, -4, 4.4384,
-  4, -5.5, 4.4384;
+  3.5, -5.5, 4.4384,                      !- X,Y,Z Vertex 1 {m}
+  3.5, -4, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  4, -4, 4.4384,                          !- X,Y,Z Vertex 3 {m}
+  4, -5.5, 4.4384;                        !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {16515512-060a-41cf-95bb-50bdcfd16084}, !- Handle
-  Facade20 roof,                                 !- Name
-  RoofCeiling,                                 !- Surface Type
+  Facade20 roof,                          !- Name
+  RoofCeiling,                            !- Surface Type
   ,                                       !- Construction Name
   {e61ad634-adf0-4d48-a3d5-7c11737f6d1f}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -5.5, 5,
-  4, -4, 5,
-  3.5, -4, 5,
-  3.5, -5.5, 5;
+  4, -5.5, 5,                             !- X,Y,Z Vertex 1 {m}
+  4, -4, 5,                               !- X,Y,Z Vertex 2 {m}
+  3.5, -4, 5,                             !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 5;                           !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {dd96d1a4-9793-4237-9447-d0d9749fac2c}, !- Handle
-  Facade20 wall c0,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade20 wall c0,                       !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {e61ad634-adf0-4d48-a3d5-7c11737f6d1f}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 5,
-  3.5, -4, 5,
-  3.5, -4, 4.4384,
-  3.5, -5.5, 4.4384;
+  3.5, -5.5, 5,                           !- X,Y,Z Vertex 1 {m}
+  3.5, -4, 5,                             !- X,Y,Z Vertex 2 {m}
+  3.5, -4, 4.4384,                        !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 4.4384;                      !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {f54ff9c3-ee0b-4241-b627-bbffeffff705}, !- Handle
-  Facade20 wall c1,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade20 wall c1,                       !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {e61ad634-adf0-4d48-a3d5-7c11737f6d1f}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -5.5, 4.4384,
-  4, -4, 4.4384,
-  4, -4, 5,
-  4, -5.5, 5;
+  4, -5.5, 4.4384,                        !- X,Y,Z Vertex 1 {m}
+  4, -4, 4.4384,                          !- X,Y,Z Vertex 2 {m}
+  4, -4, 5,                               !- X,Y,Z Vertex 3 {m}
+  4, -5.5, 5;                             !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {34691973-3025-4f83-bf08-394670005625}, !- Handle
-  Facade20 end wall a0,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade20 end wall a0,                   !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {e61ad634-adf0-4d48-a3d5-7c11737f6d1f}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 4.4384,
-  4, -5.5, 4.4384,
-  4, -5.5, 5,
-  3.5, -5.5, 5;
+  3.5, -5.5, 4.4384,                      !- X,Y,Z Vertex 1 {m}
+  4, -5.5, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  4, -5.5, 5,                             !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 5;                           !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {b3b1500b-d77d-40da-8cbb-2bc188ce1dae}, !- Handle
-  Facade20 end wall a1,                                 !- Name
-  Wall,                                 !- Surface Type
+  Facade20 end wall a1,                   !- Name
+  Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {e61ad634-adf0-4d48-a3d5-7c11737f6d1f}, !- Space Name
-  Outdoors,                                   !- Outside Boundary Condition
+  Outdoors,                               !- Outside Boundary Condition
   ,                                       !- Outside Boundary Condition Object
-  SunExposed,                                  !- Sun Exposure
-  WindExposed,                                 !- Wind Exposure
+  SunExposed,                             !- Sun Exposure
+  WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -4, 5,
-  4, -4, 5,
-  4, -4, 4.4384,
-  3.5, -4, 4.4384;
+  3.5, -4, 5,                             !- X,Y,Z Vertex 1 {m}
+  4, -4, 5,                               !- X,Y,Z Vertex 2 {m}
+  4, -4, 4.4384,                          !- X,Y,Z Vertex 3 {m}
+  3.5, -4, 4.4384;                        !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {a8e2987c-df3a-4d47-89d9-ad2cfcf29e49}, !- Handle
-  Chimney glass 1,                                 !- Name
-  FixedWindow,                                 !- Sub Surface Type
+  Chimney glass 1,                        !- Name
+  FixedWindow,                            !- Sub Surface Type
   ,                                       !- Construction Name
   {09a2c203-3bce-4fab-b746-67130579fda6}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24033,15 +24044,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.11, -6.928667, 1.361111,
-  3.11, -6.997088, 0.055556,
-  3.89, -6.997088, 0.055556,
-  3.89, -6.928667, 1.361111;
+  3.11, -6.928667, 1.361111,              !- X,Y,Z Vertex 1 {m}
+  3.11, -6.997088, 0.055556,              !- X,Y,Z Vertex 2 {m}
+  3.89, -6.997088, 0.055556,              !- X,Y,Z Vertex 3 {m}
+  3.89, -6.928667, 1.361111;              !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {aa944c46-bfbf-43f3-8171-8a224ee92973}, !- Handle
-  Chimney glass 2,                                 !- Name
-  FixedWindow,                                 !- Sub Surface Type
+  Chimney glass 2,                        !- Name
+  FixedWindow,                            !- Sub Surface Type
   ,                                       !- Construction Name
   {09a2c203-3bce-4fab-b746-67130579fda6}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24049,15 +24060,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.11, -6.854908, 2.768519,
-  3.11, -6.924785, 1.435185,
-  3.89, -6.924785, 1.435185,
-  3.89, -6.854908, 2.768519;
+  3.11, -6.854908, 2.768519,              !- X,Y,Z Vertex 1 {m}
+  3.11, -6.924785, 1.435185,              !- X,Y,Z Vertex 2 {m}
+  3.89, -6.924785, 1.435185,              !- X,Y,Z Vertex 3 {m}
+  3.89, -6.854908, 2.768519;              !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {2a047ab9-14e1-40cd-aaf6-b0f79f4814e0}, !- Handle
-  Chimney glass 3,                                 !- Name
-  FixedWindow,                                 !- Sub Surface Type
+  Chimney glass 3,                        !- Name
+  FixedWindow,                            !- Sub Surface Type
   ,                                       !- Construction Name
   {09a2c203-3bce-4fab-b746-67130579fda6}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24065,15 +24076,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.11, -6.781634, 4.166667,
-  3.11, -6.851026, 2.842593,
-  3.89, -6.851026, 2.842593,
-  3.89, -6.781634, 4.166667;
+  3.11, -6.781634, 4.166667,              !- X,Y,Z Vertex 1 {m}
+  3.11, -6.851026, 2.842593,              !- X,Y,Z Vertex 2 {m}
+  3.89, -6.851026, 2.842593,              !- X,Y,Z Vertex 3 {m}
+  3.89, -6.781634, 4.166667;              !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {ca2ce06f-c466-4956-99c6-ed30e464bd48}, !- Handle
-  Chimney glass 4,                                 !- Name
-  FixedWindow,                                 !- Sub Surface Type
+  Chimney glass 4,                        !- Name
+  FixedWindow,                            !- Sub Surface Type
   ,                                       !- Construction Name
   {09a2c203-3bce-4fab-b746-67130579fda6}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24081,15 +24092,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.11, -6.70836, 5.564815,
-  3.11, -6.777752, 4.240741,
-  3.89, -6.777752, 4.240741,
-  3.89, -6.70836, 5.564815;
+  3.11, -6.70836, 5.564815,               !- X,Y,Z Vertex 1 {m}
+  3.11, -6.777752, 4.240741,              !- X,Y,Z Vertex 2 {m}
+  3.89, -6.777752, 4.240741,              !- X,Y,Z Vertex 3 {m}
+  3.89, -6.70836, 5.564815;               !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {5687d3de-0724-471d-abe6-760e858b22d1}, !- Handle
-  Chimney glass 5,                                 !- Name
-  FixedWindow,                                 !- Sub Surface Type
+  Chimney glass 5,                        !- Name
+  FixedWindow,                            !- Sub Surface Type
   ,                                       !- Construction Name
   {09a2c203-3bce-4fab-b746-67130579fda6}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24097,15 +24108,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.11, -6.636057, 6.944444,
-  3.11, -6.704478, 5.638889,
-  3.89, -6.704478, 5.638889,
-  3.89, -6.636057, 6.944444;
+  3.11, -6.636057, 6.944444,              !- X,Y,Z Vertex 1 {m}
+  3.11, -6.704478, 5.638889,              !- X,Y,Z Vertex 2 {m}
+  3.89, -6.704478, 5.638889,              !- X,Y,Z Vertex 3 {m}
+  3.89, -6.636057, 6.944444;              !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {c0bdbb4e-4ef4-4c3c-b7dd-057c2f5d2cbc}, !- Handle
-  Intake Facade05,                                 !- Name
-  OperableWindow,                                 !- Sub Surface Type
+  Intake Facade05,                        !- Name
+  OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {7e4aeee2-af3c-4431-9ad5-3f3ac3181292}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24113,15 +24124,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  -1.2, -6.5, 0.2,
-  -1.2, -6.5, 0.1,
-  -0.6, -6.5, 0.1,
-  -0.6, -6.5, 0.2;
+  -1.2, -6.5, 0.2,                        !- X,Y,Z Vertex 1 {m}
+  -1.2, -6.5, 0.1,                        !- X,Y,Z Vertex 2 {m}
+  -0.6, -6.5, 0.1,                        !- X,Y,Z Vertex 3 {m}
+  -0.6, -6.5, 0.2;                        !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {d2bf411e-1740-4dd2-9848-91d9c4e5b472}, !- Handle
-  Intake Facade06,                                 !- Name
-  OperableWindow,                                 !- Sub Surface Type
+  Intake Facade06,                        !- Name
+  OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {3e6e9d0e-9bc6-42fa-9a00-2629e2bd4271}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24129,15 +24140,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  4, -5.1, 0.2,
-  4, -5.1, 0.1,
-  4, -4.5, 0.1,
-  4, -4.5, 0.2;
+  4, -5.1, 0.2,                           !- X,Y,Z Vertex 1 {m}
+  4, -5.1, 0.1,                           !- X,Y,Z Vertex 2 {m}
+  4, -4.5, 0.1,                           !- X,Y,Z Vertex 3 {m}
+  4, -4.5, 0.2;                           !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {6477ad51-436c-459d-8449-0c991433a28b}, !- Handle
-  Intake Facade07,                                 !- Name
-  OperableWindow,                                 !- Sub Surface Type
+  Intake Facade07,                        !- Name
+  OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {bee70264-973c-4f3d-8226-9fc04c341d25}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24145,15 +24156,15 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  4, -5.95, 0.25,
-  4, -5.95, 0.1,
-  4, -5.55, 0.1,
-  4, -5.55, 0.25;
+  4, -5.95, 0.25,                         !- X,Y,Z Vertex 1 {m}
+  4, -5.95, 0.1,                          !- X,Y,Z Vertex 2 {m}
+  4, -5.55, 0.1,                          !- X,Y,Z Vertex 3 {m}
+  4, -5.55, 0.25;                         !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {5b26d7d3-efc4-4072-9e86-90b14fb2b0f1}, !- Handle
-  Outtake damper Facade07,                                 !- Name
-  OperableWindow,                                 !- Sub Surface Type
+  Outtake damper Facade07,                !- Name
+  OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {cea47e60-f09c-47e3-8593-0aae5aaa120b}, !- Surface Name
   ,                                       !- Outside Boundary Condition Object
@@ -24161,30 +24172,30 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.65, -6, 4.15,
-  3.65, -6, 3.45,
-  3.95, -6, 3.45,
-  3.95, -6, 4.15;
+  3.65, -6, 4.15,                         !- X,Y,Z Vertex 1 {m}
+  3.65, -6, 3.45,                         !- X,Y,Z Vertex 2 {m}
+  3.95, -6, 3.45,                         !- X,Y,Z Vertex 3 {m}
+  3.95, -6, 4.15;                         !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {a7ec3f65-8c43-4be4-9367-dd27ff369453}, !- Handle
-  Outtake damper Facade16,                                 !- Name
+  Outtake damper Facade16,                !- Name
   OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {67bdf9cd-46ee-4105-8203-6bc8239bc880}, !- Surface Name
-  ,                              !- Outside Boundary Condition Object
+  ,                                       !- Outside Boundary Condition Object
   ,                                       !- View Factor to Ground
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3, -6.35, 3.2384,
-  3, -6.35, 2.5384,
-  3, -6.05, 2.5384,
-  3, -6.05, 3.2384;
+  3, -6.35, 3.2384,                       !- X,Y,Z Vertex 1 {m}
+  3, -6.35, 2.5384,                       !- X,Y,Z Vertex 2 {m}
+  3, -6.05, 2.5384,                       !- X,Y,Z Vertex 3 {m}
+  3, -6.05, 3.2384;                       !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {6b4bed53-a1a7-4de8-abd5-a87dafbfbde4}, !- Handle
-  Face 192 top, !- Name
+  Face 192 top,                           !- Name
   Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {74961514-b130-41fa-81ad-54869b9dcc68}, !- Space Name
@@ -24194,14 +24205,14 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -5.5, 5,
-  4, -6, 5,
-  4, -6, 4.4384,
-  4, -5.5, 4.4384;
+  4, -5.5, 5,                             !- X,Y,Z Vertex 1 {m}
+  4, -6, 5,                               !- X,Y,Z Vertex 2 {m}
+  4, -6, 4.4384,                          !- X,Y,Z Vertex 3 {m}
+  4, -5.5, 4.4384;                        !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {2262781b-55e1-450c-97c6-b6fa8a387ac9}, !- Handle
-  Face 193 top, !- Name
+  Face 193 top,                           !- Name
   Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {74961514-b130-41fa-81ad-54869b9dcc68}, !- Space Name
@@ -24211,14 +24222,14 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -6, 5,
-  3.5, -6, 5,
-  3.5, -6, 4.4384,
-  4, -6, 4.4384;
+  4, -6, 5,                               !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 5,                             !- X,Y,Z Vertex 2 {m}
+  3.5, -6, 4.4384,                        !- X,Y,Z Vertex 3 {m}
+  4, -6, 4.4384;                          !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {a5eb90b3-4fe0-48cf-b1f2-d94ebf908cae}, !- Handle
-  Face 196 top, !- Name
+  Face 196 top,                           !- Name
   Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {74961514-b130-41fa-81ad-54869b9dcc68}, !- Space Name
@@ -24228,14 +24239,14 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 5,
-  4, -5.5, 5,
-  4, -5.5, 4.4384,
-  3.5, -5.5, 4.4384;
+  3.5, -5.5, 5,                           !- X,Y,Z Vertex 1 {m}
+  4, -5.5, 5,                             !- X,Y,Z Vertex 2 {m}
+  4, -5.5, 4.4384,                        !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 4.4384;                      !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {2ad5dc14-3bc7-4fad-8f2f-fb13408325a7}, !- Handle
-  Facade21 roof, !- Name
+  Facade21 roof,                          !- Name
   RoofCeiling,                            !- Surface Type
   ,                                       !- Construction Name
   {74961514-b130-41fa-81ad-54869b9dcc68}, !- Space Name
@@ -24252,24 +24263,24 @@ OS:Surface,
 
 OS:Surface,
   {883eda0c-5ab7-4b8d-a38a-7abb3379895d}, !- Handle
-  Facade21 floor, !- Name
-  Floor, !- Surface Type
+  Facade21 floor,                         !- Name
+  Floor,                                  !- Surface Type
   ,                                       !- Construction Name
   {74961514-b130-41fa-81ad-54869b9dcc68}, !- Space Name
-  Ground, !- Outside Boundary Condition
-  , !- Outside Boundary Condition Object
-  NoSun, !- Sun Exposure
-  NoWind, !- Wind Exposure
+  Ground,                                 !- Outside Boundary Condition
+  ,                                       !- Outside Boundary Condition Object
+  NoSun,                                  !- Sun Exposure
+  NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -5.5, 4.4384,
-  4, -6, 4.4384,
-  3.5, -6, 4.4384,
-  3.5, -5.5, 4.4384;
+  4, -5.5, 4.4384,                        !- X,Y,Z Vertex 1 {m}
+  4, -6, 4.4384,                          !- X,Y,Z Vertex 2 {m}
+  3.5, -6, 4.4384,                        !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 4.4384;                      !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {f6fc9792-74d9-47e4-a624-dc5beea382b7}, !- Handle
-  Face 195 upper, !- Name
+  Face 195 upper,                         !- Name
   Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {74961514-b130-41fa-81ad-54869b9dcc68}, !- Space Name
@@ -24279,14 +24290,14 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -5.5, 4.8768,
-  3.5, -5.5, 4.4384,
-  3.5, -6, 4.4384,
-  3.5, -6, 4.8768;
+  3.5, -5.5, 4.8768,                      !- X,Y,Z Vertex 1 {m}
+  3.5, -5.5, 4.4384,                      !- X,Y,Z Vertex 2 {m}
+  3.5, -6, 4.4384,                        !- X,Y,Z Vertex 3 {m}
+  3.5, -6, 4.8768;                        !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {f1b7a41d-16af-4678-acc5-718c7123682c}, !- Handle
-  Face 313 upper, !- Name
+  Face 313 upper,                         !- Name
   Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {6e4cf903-1556-4634-9356-9764c3363cfd}, !- Space Name
@@ -24296,14 +24307,14 @@ OS:Surface,
   NoWind,                                 !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3.5, -6, 4.8768,
-  3.5, -6, 4.4384,
-  3.5, -5.5, 4.4384,
-  3.5, -5.5, 4.8768;
+  3.5, -6, 4.8768,                        !- X,Y,Z Vertex 1 {m}
+  3.5, -6, 4.4384,                        !- X,Y,Z Vertex 2 {m}
+  3.5, -5.5, 4.4384,                      !- X,Y,Z Vertex 3 {m}
+  3.5, -5.5, 4.8768;                      !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {050b4793-c7cf-4fc6-9ab1-7fc452297ac9}, !- Handle
-  Outtake damper Facade21,                                 !- Name
+  Outtake damper Facade21,                !- Name
   OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {2262781b-55e1-450c-97c6-b6fa8a387ac9}, !- Surface Name
@@ -24312,14 +24323,14 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.98, -6, 4.947461,
-  3.52, -6, 4.947461,
-  3.52, -6, 4.490939,
-  3.98, -6, 4.490939;
+  3.98, -6, 4.947461,                     !- X,Y,Z Vertex 1 {m}
+  3.52, -6, 4.947461,                     !- X,Y,Z Vertex 2 {m}
+  3.52, -6, 4.490939,                     !- X,Y,Z Vertex 3 {m}
+  3.98, -6, 4.490939;                     !- X,Y,Z Vertex 4 {m}
 
 OS:SubSurface,
   {dfa18cf6-e414-46e9-86b6-7a9ae0054214}, !- Handle
-  Gap Facade21-Facade20,                                 !- Name
+  Gap Facade21-Facade20,                  !- Name
   OperableWindow,                         !- Sub Surface Type
   ,                                       !- Construction Name
   {a5eb90b3-4fe0-48cf-b1f2-d94ebf908cae}, !- Surface Name
@@ -24328,14 +24339,14 @@ OS:SubSurface,
   ,                                       !- Frame and Divider Name
   ,                                       !- Multiplier
   ,                                       !- Number of Vertices
-  3.52, -5.5, 4.947461,
-  3.98, -5.5, 4.947461,
-  3.98, -5.5, 4.490939,
-  3.52, -5.5, 4.490939;
+  3.52, -5.5, 4.947461,                   !- X,Y,Z Vertex 1 {m}
+  3.98, -5.5, 4.947461,                   !- X,Y,Z Vertex 2 {m}
+  3.98, -5.5, 4.490939,                   !- X,Y,Z Vertex 3 {m}
+  3.52, -5.5, 4.490939;                   !- X,Y,Z Vertex 4 {m}
 
 OS:Surface,
   {ddf44e6c-c38f-4f65-a790-299f08213661}, !- Handle
-  Face 152 lower triangle,                  !- Name
+  Face 152 lower triangle,                !- Name
   Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {7d60f930-b7cb-473b-8671-72d4d1f4f129}, !- Space Name
@@ -24345,13 +24356,13 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  3, -6.633146, 7,
-  3, -6.633146, 0,
-  3, -7, 0;
+  3, -6.633146, 7,                        !- X,Y,Z Vertex 1 {m}
+  3, -6.633146, 0,                        !- X,Y,Z Vertex 2 {m}
+  3, -7, 0;                               !- X,Y,Z Vertex 3 {m}
 
 OS:Surface,
   {865e44fc-269d-4147-b885-4858e0d8af6e}, !- Handle
-  Face 157 lower triangle,                  !- Name
+  Face 157 lower triangle,                !- Name
   Wall,                                   !- Surface Type
   ,                                       !- Construction Name
   {7d60f930-b7cb-473b-8671-72d4d1f4f129}, !- Space Name
@@ -24361,6 +24372,129 @@ OS:Surface,
   WindExposed,                            !- Wind Exposure
   ,                                       !- View Factor to Ground
   ,                                       !- Number of Vertices
-  4, -6.633146, 7,
-  4, -7, 0,
-  4, -6.633146, 0;
+  4, -6.633146, 7,                        !- X,Y,Z Vertex 1 {m}
+  4, -7, 0,                               !- X,Y,Z Vertex 2 {m}
+  4, -6.633146, 0;                        !- X,Y,Z Vertex 3 {m}
+
+OS:Schedule:Ruleset,
+  {3c0f0e51-4d3d-410a-a312-e28bd3e9c7fb}, !- Handle
+  Work efficiency 0,                      !- Name
+  {a6551362-da51-48ae-a3d2-5bf9df2fdc74}, !- Schedule Type Limits Name
+  {a06e9089-351e-4492-b764-1d27a2d51f8d}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {a06e9089-351e-4492-b764-1d27a2d51f8d}, !- Handle
+  Schedule Day 2,                         !- Name
+  {a6551362-da51-48ae-a3d2-5bf9df2fdc74}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0;                                      !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {726dbbe8-eb49-4ea0-8bdd-7009cc506d4c}, !- Handle
+  Air velocity 0.1 m/s,                   !- Name
+  {9ffa1f68-088a-49a4-848f-7f9430b95b6e}, !- Schedule Type Limits Name
+  {9cb1a710-243d-4be5-ba17-d0c7151ad04c}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {9cb1a710-243d-4be5-ba17-d0c7151ad04c}, !- Handle
+  Schedule Day 3,                         !- Name
+  {9ffa1f68-088a-49a4-848f-7f9430b95b6e}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0.1;                                    !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Handle
+  Clothing insulation 0.5 summer 1.0 winter [clo], !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  {c931bfe6-cfd6-438b-b970-cac6a3cdad58}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {c931bfe6-cfd6-438b-b970-cac6a3cdad58}, !- Handle
+  Schedule Day 4,                         !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0.5;                                    !- Value Until Time 1
+
+OS:Schedule:Rule,
+  {9a0b6576-f47a-4e7b-b677-429ef32324ea}, !- Handle
+  winter 1/1-3/31,                        !- Name
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Schedule Ruleset Name
+  1,                                      !- Rule Order
+  {45bfdd32-134f-4151-a522-1d453063cbbc}, !- Day Schedule Name
+  Yes,                                    !- Apply Sunday
+  Yes,                                    !- Apply Monday
+  Yes,                                    !- Apply Tuesday
+  Yes,                                    !- Apply Wednesday
+  Yes,                                    !- Apply Thursday
+  Yes,                                    !- Apply Friday
+  Yes,                                    !- Apply Saturday
+  DateRange,                              !- Date Specification Type
+  1,                                      !- Start Month
+  1,                                      !- Start Day
+  3,                                      !- End Month
+  31;                                     !- End Day
+
+OS:Schedule:Day,
+  {45bfdd32-134f-4151-a522-1d453063cbbc}, !- Handle
+  Schedule Day 8,                         !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  1;                                      !- Value Until Time 1
+
+OS:Schedule:Rule,
+  {409d464e-0d64-4751-b2db-547942681501}, !- Handle
+  winter 11/1-12/31,                      !- Name
+  {6ec191a8-75be-46fe-9745-f332312a8375}, !- Schedule Ruleset Name
+  0,                                      !- Rule Order
+  {be14ec82-0e0f-45ec-afcb-0742c82fccce}, !- Day Schedule Name
+  Yes,                                    !- Apply Sunday
+  Yes,                                    !- Apply Monday
+  Yes,                                    !- Apply Tuesday
+  Yes,                                    !- Apply Wednesday
+  Yes,                                    !- Apply Thursday
+  Yes,                                    !- Apply Friday
+  Yes,                                    !- Apply Saturday
+  DateRange,                              !- Date Specification Type
+  11,                                     !- Start Month
+  1,                                      !- Start Day
+  12,                                     !- End Month
+  31;                                     !- End Day
+
+OS:Schedule:Day,
+  {be14ec82-0e0f-45ec-afcb-0742c82fccce}, !- Handle
+  Schedule Day 9,                         !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  1;                                      !- Value Until Time 1
+
+OS:Output:Variable,
+  {5c4ff021-81b5-44d5-8962-0b0290e33e20}, !- Handle
+  Output Variable 20,                     !- Name
+  *,                                      !- Key Value
+  Zone Thermal Comfort Fanger Model PMV,  !- Variable Name
+  Hourly;                                 !- Reporting Frequency
+
+OS:Output:Variable,
+  {e8d5b920-871f-4ec5-9db9-96e91a725ac9}, !- Handle
+  Output Variable 21,                     !- Name
+  *,                                      !- Key Value
+  Zone Thermal Comfort Fanger Model PPD,  !- Variable Name
+  Hourly;                                 !- Reporting Frequency
+
+OS:Output:Variable,
+  {b25f6f80-49c1-4a74-b310-09ff4e2c90a1}, !- Handle
+  Output Variable 22,                     !- Name
+  *,                                      !- Key Value
+  Zone People Occupant Count,             !- Variable Name
+  Hourly;                                 !- Reporting Frequency
+

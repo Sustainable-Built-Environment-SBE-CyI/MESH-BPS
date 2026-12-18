@@ -4,3 +4,5 @@ adiabatic/runs_*/
 __pycache__/
 *.pyc
 logs/main_test.log
+logs/post.log
+logs/rerun_comfort.log

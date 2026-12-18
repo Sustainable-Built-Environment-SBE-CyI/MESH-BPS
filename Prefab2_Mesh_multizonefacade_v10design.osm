@@ -1330,7 +1330,11 @@ OS:People:Definition,
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
   Yes,                                    !- Enable ASHRAE 55 Comfort Warnings
-  EnclosureAveraged;                      !- Mean Radiant Temperature Calculation Type
+  EnclosureAveraged,                      !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger,                                 !- Thermal Comfort Model Type 2
+  Fanger,                                 !- Thermal Comfort Model Type 3
+  Fanger;                                 !- Thermal Comfort Model Type 4
 
 OS:People:Definition,
   {91dbcda0-649a-4786-90b7-b2b10aac32ea}, !- Handle
@@ -1342,7 +1346,10 @@ OS:People:Definition,
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
-  Yes;                                    !- Enable ASHRAE 55 Comfort Warnings
+  Yes,                                    !- Enable ASHRAE 55 Comfort Warnings
+  ,                                       !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger;                                 !- Thermal Comfort Model Type 2
 
 OS:People:Definition,
   {bf26b43c-771f-4cff-aa3a-72a62c9fe33d}, !- Handle
@@ -1354,7 +1361,10 @@ OS:People:Definition,
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
-  Yes;                                    !- Enable ASHRAE 55 Comfort Warnings
+  Yes,                                    !- Enable ASHRAE 55 Comfort Warnings
+  ,                                       !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger;                                 !- Thermal Comfort Model Type 2
 
 OS:People:Definition,
   {d0da6ff0-3d63-4092-8b14-f7cc7ce38684}, !- Handle
@@ -1366,7 +1376,10 @@ OS:People:Definition,
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
   ,                                       !- Carbon Dioxide Generation Rate {m3/s-W}
-  No;                                     !- Enable ASHRAE 55 Comfort Warnings
+  No,                                     !- Enable ASHRAE 55 Comfort Warnings
+  ,                                       !- Mean Radiant Temperature Calculation Type
+  Fanger,                                 !- Thermal Comfort Model Type 1
+  Fanger;                                 !- Thermal Comfort Model Type 2
 
 OS:Lights:Definition,
   {ae7951ff-4588-493f-bd54-60beb48a0673}, !- Handle
@@ -1525,11 +1538,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {be3fbdad-1b51-4d02-bb8d-4ee38691762d}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Clothing Insulation Schedule Name
+  {f1f712c9-b9fd-4797-8dbb-9994ef727237}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1540,11 +1553,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {be3fbdad-1b51-4d02-bb8d-4ee38691762d}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Clothing Insulation Schedule Name
+  {f1f712c9-b9fd-4797-8dbb-9994ef727237}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1555,11 +1568,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {be3fbdad-1b51-4d02-bb8d-4ee38691762d}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Clothing Insulation Schedule Name
+  {f1f712c9-b9fd-4797-8dbb-9994ef727237}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1570,11 +1583,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {be3fbdad-1b51-4d02-bb8d-4ee38691762d}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Clothing Insulation Schedule Name
+  {f1f712c9-b9fd-4797-8dbb-9994ef727237}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:People,
@@ -1585,11 +1598,11 @@ OS:People,
   ,                                       !- Number of People Schedule Name
   ,                                       !- Activity Level Schedule Name
   ,                                       !- Surface Name/Angle Factor List Name
-  ,                                       !- Work Efficiency Schedule Name
+  {be3fbdad-1b51-4d02-bb8d-4ee38691762d}, !- Work Efficiency Schedule Name
   ClothingInsulationSchedule,             !- Clothing Insulation Calculation Method
   ,                                       !- Clothing Insulation Calculation Method Schedule Name
-  ,                                       !- Clothing Insulation Schedule Name
-  ,                                       !- Air Velocity Schedule Name
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Clothing Insulation Schedule Name
+  {f1f712c9-b9fd-4797-8dbb-9994ef727237}, !- Air Velocity Schedule Name
   1;                                      !- Multiplier
 
 OS:Lights,
@@ -25516,4 +25529,126 @@ OS:Surface,
   3.84, -6.84446805131086, 0.105556,      !- X,Y,Z Vertex 2 {m}
   3.16, -6.84446805131086, 0.105556,      !- X,Y,Z Vertex 3 {m}
   3.16, -6.48867794868914, 6.894444;      !- X,Y,Z Vertex 4 {m}
+
+OS:Schedule:Ruleset,
+  {be3fbdad-1b51-4d02-bb8d-4ee38691762d}, !- Handle
+  Work efficiency 0,                      !- Name
+  {a6551362-da51-48ae-a3d2-5bf9df2fdc74}, !- Schedule Type Limits Name
+  {483f9224-fd86-41fb-8e19-b9713bce308b}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {483f9224-fd86-41fb-8e19-b9713bce308b}, !- Handle
+  Schedule Day 2,                         !- Name
+  {a6551362-da51-48ae-a3d2-5bf9df2fdc74}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0;                                      !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {f1f712c9-b9fd-4797-8dbb-9994ef727237}, !- Handle
+  Air velocity 0.1 m/s,                   !- Name
+  {9ffa1f68-088a-49a4-848f-7f9430b95b6e}, !- Schedule Type Limits Name
+  {f894319d-422b-479f-8b9a-504adde26f25}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {f894319d-422b-479f-8b9a-504adde26f25}, !- Handle
+  Schedule Day 3,                         !- Name
+  {9ffa1f68-088a-49a4-848f-7f9430b95b6e}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0.1;                                    !- Value Until Time 1
+
+OS:Schedule:Ruleset,
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Handle
+  Clothing insulation 0.5 summer 1.0 winter [clo], !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  {62565f76-5e2e-41bf-bbc7-a11c178b05d5}; !- Default Day Schedule Name
+
+OS:Schedule:Day,
+  {62565f76-5e2e-41bf-bbc7-a11c178b05d5}, !- Handle
+  Schedule Day 4,                         !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  0.5;                                    !- Value Until Time 1
+
+OS:Schedule:Rule,
+  {103aa875-873e-4502-a8bd-9d3c1cd65c0b}, !- Handle
+  winter 1/1-3/31,                        !- Name
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Schedule Ruleset Name
+  1,                                      !- Rule Order
+  {1423ab94-49b8-4bcb-b64f-48b7d8f5e6f6}, !- Day Schedule Name
+  Yes,                                    !- Apply Sunday
+  Yes,                                    !- Apply Monday
+  Yes,                                    !- Apply Tuesday
+  Yes,                                    !- Apply Wednesday
+  Yes,                                    !- Apply Thursday
+  Yes,                                    !- Apply Friday
+  Yes,                                    !- Apply Saturday
+  DateRange,                              !- Date Specification Type
+  1,                                      !- Start Month
+  1,                                      !- Start Day
+  3,                                      !- End Month
+  31;                                     !- End Day
+
+OS:Schedule:Day,
+  {1423ab94-49b8-4bcb-b64f-48b7d8f5e6f6}, !- Handle
+  Schedule Day 8,                         !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  1;                                      !- Value Until Time 1
+
+OS:Schedule:Rule,
+  {5872ee20-accb-436e-aeef-7e90863ab56c}, !- Handle
+  winter 11/1-12/31,                      !- Name
+  {eca1c2c1-6cb8-4e30-aad4-cf752f4b42d3}, !- Schedule Ruleset Name
+  0,                                      !- Rule Order
+  {c05356c6-64d6-4329-b48c-c66cc7d2d526}, !- Day Schedule Name
+  Yes,                                    !- Apply Sunday
+  Yes,                                    !- Apply Monday
+  Yes,                                    !- Apply Tuesday
+  Yes,                                    !- Apply Wednesday
+  Yes,                                    !- Apply Thursday
+  Yes,                                    !- Apply Friday
+  Yes,                                    !- Apply Saturday
+  DateRange,                              !- Date Specification Type
+  11,                                     !- Start Month
+  1,                                      !- Start Day
+  12,                                     !- End Month
+  31;                                     !- End Day
+
+OS:Schedule:Day,
+  {c05356c6-64d6-4329-b48c-c66cc7d2d526}, !- Handle
+  Schedule Day 9,                         !- Name
+  {cf40017e-7b99-4086-a391-0e9ccc2e0b15}, !- Schedule Type Limits Name
+  ,                                       !- Interpolate to Timestep
+  24,                                     !- Hour 1
+  0,                                      !- Minute 1
+  1;                                      !- Value Until Time 1
+
+OS:Output:Variable,
+  {4a46dd0a-2db1-43d7-9609-1b3c5ad24a6d}, !- Handle
+  Output Variable 20,                     !- Name
+  *,                                      !- Key Value
+  Zone Thermal Comfort Fanger Model PMV,  !- Variable Name
+  Hourly;                                 !- Reporting Frequency
+
+OS:Output:Variable,
+  {a9ef2f08-a36e-45ca-abdc-df66a833321d}, !- Handle
+  Output Variable 21,                     !- Name
+  *,                                      !- Key Value
+  Zone Thermal Comfort Fanger Model PPD,  !- Variable Name
+  Hourly;                                 !- Reporting Frequency
+
+OS:Output:Variable,
+  {f1684d31-2444-4922-b6cb-28165fe1d435}, !- Handle
+  Output Variable 22,                     !- Name
+  *,                                      !- Key Value
+  Zone People Occupant Count,             !- Variable Name
+  Hourly;                                 !- Reporting Frequency
 
