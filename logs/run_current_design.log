@@ -1,0 +1,9 @@
+[start] Prefab2_withoutMesh1_cutwalls_current_design 2023
+[start] Prefab2_Mesh_multizonefacade_cutwalls_current_design 2023
+[start] Prefab2_Mesh_multizonefacade_cutwalls_current_design 2024
+[start] Prefab2_withoutMesh1_cutwalls_current_design 2024
+[ok] Prefab2_withoutMesh1_cutwalls_current_design 2024: EnergyPlus Completed Successfully-- 21 Warning; 0 Severe Errors; Elapsed Time=00hr 00min 41.35sec (exit 0)
+[ok] Prefab2_withoutMesh1_cutwalls_current_design 2023: EnergyPlus Completed Successfully-- 21 Warning; 0 Severe Errors; Elapsed Time=00hr 00min 40.73sec (exit 0)
+[ok] Prefab2_Mesh_multizonefacade_cutwalls_current_design 2024: EnergyPlus Completed Successfully-- 72 Warning; 0 Severe Errors; Elapsed Time=00hr 05min 36.41sec (exit 0)
+[ok] Prefab2_Mesh_multizonefacade_cutwalls_current_design 2023: EnergyPlus Completed Successfully-- 66 Warning; 0 Severe Errors; Elapsed Time=00hr 05min 39.30sec (exit 0)
+All simulations completed.

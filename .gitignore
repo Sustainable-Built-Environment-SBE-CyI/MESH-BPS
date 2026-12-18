@@ -1,0 +1,6 @@
+# simulation output (large; regenerate with `python main.py`)
+runs_*/
+adiabatic/runs_*/
+__pycache__/
+*.pyc
+logs/main_test.log

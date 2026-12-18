@@ -1,0 +1,5 @@
+[start] Prefab2_withoutMesh1_whole_building 2024
+[start] Prefab2_withoutMesh1_whole_building 2023
+[ok] Prefab2_withoutMesh1_whole_building 2024: EnergyPlus Completed Successfully-- 69 Warning; 0 Severe Errors; Elapsed Time=00hr 04min  8.48sec (exit 0)
+[ok] Prefab2_withoutMesh1_whole_building 2023: EnergyPlus Completed Successfully-- 69 Warning; 0 Severe Errors; Elapsed Time=00hr 04min 12.97sec (exit 0)
+All simulations completed.
