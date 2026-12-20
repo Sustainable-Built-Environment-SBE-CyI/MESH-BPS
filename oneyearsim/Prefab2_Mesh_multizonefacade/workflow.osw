@@ -1,0 +1,23 @@
+{
+   "created_at": "20260110T142307Z",
+   "seed_file": "../Prefab2_Mesh_multizonefacade.osm",
+   "steps": [
+      {
+         "arguments": {
+            "open_area_fraction_schedule": "{c0d67012-92a4-404a-811d-b70e0df502df}"
+         },
+         "description": "This measure models natural ventilation to thermal zones with operable casement type windows.  It is not intended to model natural ventilation that relies on interzone, stack driven air transfer.",
+         "measure_dir_name": "AddWindAndStackOpenArea",
+         "modeler_description": "This measure adds ZoneVentilation:WindandStackOpenArea objects to a zone for each window of a specified operable window construction. The user can specify values for minimum and maximum zone and outdoor air temperatures and wind speed that set limits on when the ventilation is active. The airflow rate is the quadrature sum of wind driven and stack effect driven air flow. Airflow driven by wind is a function of opening effectiveness, area, scheduled open area fraction, and wind speed. Airflow driven by the stack effect is a function of the discharge coefficient, area, scheduled open area fraction, and height difference to the neutral pressure level. This measure takes the height difference as one quarter the window height, and as such is only intended to model natural ventilation in single zones where a few large operable casement type windows or doors account for the majority of operable area. It is not intended to model natural ventilation that relies on interzone, stack driven air transfer where ventilation flow through a opening is unidirectional.",
+         "name": "Add Wind and Stack Open Area"
+      },
+      {
+         "arguments": {},
+         "measure_dir_name": "AddFacadeAirflowNetwork",
+         "name": "Add Facade Airflow Network",
+         "description": "AirflowNetwork for the facade and chimney zones: dampers connect zones; facade vents and chimney inlet/outlet connect to outdoors."
+      }
+   ],
+   "updated_at": "20261201T094111Z",
+   "weather_file": "CYP_NI_Nicosia_Aglantzia.epw"
+}

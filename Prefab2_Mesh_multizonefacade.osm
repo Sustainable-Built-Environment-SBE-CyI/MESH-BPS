@@ -1388,7 +1388,7 @@ OS:People:Definition,
   189.1-2009 - Office - ClosedOffice - CZ1-3 People Definition, !- Name
   People/Area,                            !- Number of People Calculation Method
   ,                                       !- Number of People {people}
-  0.33,                                   !- People per Space Floor Area {person/m2}
+  0.11,                                   !- People per Space Floor Area {person/m2}
   ,                                       !- Space Floor Area per Person {m2/person}
   0.3,                                    !- Fraction Radiant
   ,                                       !- Sensible Heat Fraction
