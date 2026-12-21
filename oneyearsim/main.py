@@ -35,6 +35,7 @@ POST = [
     ("adiabatic", AD / "plot_savings_current_design.py"),
     ("adiabatic", AD / "plot_savings_ground_intakes.py"),
     ("adiabatic", AD / "savings_current_design_ground_intakes.py"),
+    ("adiabatic", AD / "savings_table.py"),
     ("adiabatic", FIG / "plots_cutwalls_current_design.py"),
     ("adiabatic", FIG / "plots_cutwalls_ground_intakes.py"),
     ("adiabatic", FIG / "plots_airspeed_current_design.py"),

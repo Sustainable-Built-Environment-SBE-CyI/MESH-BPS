@@ -9396,11 +9396,6 @@ OS:Output:Variable,
   Heating Coil Electricity Energy,        !- Variable Name
   Hourly;                                 !- Reporting Frequency
 
-OS:RunPeriodControl:DaylightSavingTime,
-  {4cc644a3-c89b-468b-b671-6e6d3aae3091}, !- Handle
-  2nd Sunday in March,                    !- Start Date
-  1st Sunday in November;                 !- End Date
-
 OS:Schedule:Ruleset,
   {66294328-d138-44b9-99b3-e75bb72ca3db}, !- Handle
   Work efficiency 0,                      !- Name
