@@ -1386,7 +1386,7 @@ OS:Lights:Definition,
   189.1-2009 - Office - ClosedOffice - CZ1-3 Lights Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Lighting Level {W}
-  10.6562713125426,                       !- Watts per Space Floor Area {W/m2}
+  6,                                      !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:Lights:Definition,
@@ -1394,7 +1394,7 @@ OS:Lights:Definition,
   189.1-2009 - Office - Corridor - CZ1-3 Lights Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Lighting Level {W}
-  4.84375968751938,                       !- Watts per Space Floor Area {W/m2}
+  6,                                      !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:Lights:Definition,
@@ -1402,7 +1402,7 @@ OS:Lights:Definition,
   189.1-2009 - Office - Lobby - CZ1-3 Lights Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Lighting Level {W}
-  12.5937751875504,                       !- Watts per Space Floor Area {W/m2}
+  6,                                      !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:Lights:Definition,
@@ -1410,7 +1410,7 @@ OS:Lights:Definition,
   189.1-2009 - Office - Restroom - CZ1-3 Lights Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Lighting Level {W}
-  8.71876743753488,                       !- Watts per Space Floor Area {W/m2}
+  6,                                      !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:Lights:Definition,
@@ -1418,7 +1418,7 @@ OS:Lights:Definition,
   189.1-2009 - Office - Stair - CZ1-3 Lights Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Lighting Level {W}
-  5.81251162502325,                       !- Watts per Space Floor Area {W/m2}
+  6,                                      !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:Lights:Definition,
@@ -1426,7 +1426,7 @@ OS:Lights:Definition,
   189.1-2009 - Office - Storage - CZ1-3 Lights Definition, !- Name
   Watts/Area,                             !- Design Level Calculation Method
   ,                                       !- Lighting Level {W}
-  7.750015500031,                         !- Watts per Space Floor Area {W/m2}
+  6,                                      !- Watts per Space Floor Area {W/m2}
   ;                                       !- Watts per Person {W/person}
 
 OS:ElectricEquipment:Definition,
@@ -9580,7 +9580,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -9670,7 +9670,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 3,                    !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -10128,7 +10128,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -10163,7 +10163,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 4,                    !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -10601,7 +10601,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -10636,7 +10636,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 5,                    !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -11074,7 +11074,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -11109,7 +11109,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 6,                    !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -11547,7 +11547,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -11582,7 +11582,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 7,                    !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -12020,7 +12020,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -12055,7 +12055,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 8,                    !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -12493,7 +12493,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -12528,7 +12528,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 9,                    !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -12966,7 +12966,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -13001,7 +13001,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 10,                   !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -13439,7 +13439,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -13474,7 +13474,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 11,                   !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -13912,7 +13912,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -13947,7 +13947,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 12,                   !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -14385,7 +14385,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -14420,7 +14420,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 13,                   !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -14858,7 +14858,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -14893,7 +14893,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 14,                   !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -15331,7 +15331,7 @@ OS:Coil:Cooling:DX:SingleSpeed,
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   autosize,                               !- Rated Total Cooling Capacity {W}
   autosize,                               !- Rated Sensible Heat Ratio
-  3,                                      !- Rated COP {W/W}
+  3.23,                                   !- Rated COP {W/W}
   autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Evaporator Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -15366,7 +15366,7 @@ OS:Coil:Heating:DX:SingleSpeed,
   1 Spd DX Htg Coil 15,                   !- Name
   {7c075866-889a-44b8-a41e-a2dd12b4ab03}, !- Availability Schedule Name
   Autosize,                               !- Rated Total Heating Capacity {W}
-  5,                                      !- Rated COP {W/W}
+  3.71,                                   !- Rated COP {W/W}
   Autosize,                               !- Rated Air Flow Rate {m3/s}
   773.3,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2017 {W/(m3/s)}
   934.4,                                  !- Rated Supply Fan Power Per Volume Flow Rate 2023 {W/(m3/s)}
@@ -20873,4 +20873,19 @@ OS:Output:Variable,
   *,                                      !- Key Value
   Zone People Occupant Count,             !- Variable Name
   Hourly;                                 !- Reporting Frequency
+
+OS:Site:GroundTemperature:BuildingSurface,
+  {7450b2fe-f9a6-4d1c-ad41-c964b7d2eb9f}, !- Handle
+  18,                                     !- January Ground Temperature {C}
+  19,                                     !- February Ground Temperature {C}
+  19,                                     !- March Ground Temperature {C}
+  19,                                     !- April Ground Temperature {C}
+  24,                                     !- May Ground Temperature {C}
+  24,                                     !- June Ground Temperature {C}
+  25,                                     !- July Ground Temperature {C}
+  25,                                     !- August Ground Temperature {C}
+  24,                                     !- September Ground Temperature {C}
+  24,                                     !- October Ground Temperature {C}
+  19,                                     !- November Ground Temperature {C}
+  18;                                     !- December Ground Temperature {C}
 

@@ -47,3 +47,15 @@ with EMS-controlled openings; `AddWindAndStackOpenArea`: ventilation of the with
 | `experimental_data/` | measured facade sensor data used for the model-vs-measurement figures |
 | `tools/make_whole_building.py` | record of how the equal-insulation models were derived from the earlier ones |
 | `*.epw` | TMYx 2011-2025 weather files for Nicosia, 2023 and 2024 |
+
+## v1 assumptions (this folder only)
+
+Made by `tools/make_v1.py` on top of `oneyearsim` (they reproduce a hand-edited `in-SC_2.idf`):
+
+1. **Lights**: 6 W/m2 (was 10.656).
+2. **Ground temperature**: `Site:GroundTemperature:BuildingSurface` with the monthly values 18, 19, 19, 19, 24, 24, 25, 25, 24, 24, 19, 18 degC (the models had none, so EnergyPlus used 18 degC all year).
+3. **Heat pump**: DX heating COP 3.71, DX cooling COP (EER) 3.23; electric heating coil (efficiency 1.0) unchanged.
+4. **AirflowNetwork leakage** of Office 105 and Lab 005 (`resources/leak_factors.csv` of the AddFacadeAirflowNetwork measure): 0.098833 and 0.068985 (were 0.048833 and 0.028985). EnergyPlus ignores ZoneInfiltration objects in the MESH models (AirflowNetwork present), so this leakage is their infiltration; the baseline keeps its ZoneInfiltration objects.
+5. "Part of Total Floor Area" = No for the facade / chimney spaces (reporting only).
+
+Run with `python main.py` (OpenStudio 3.11 required).
